@@ -1,35 +1,9 @@
 {
+  "_status": "deprecated_template_not_used",
+  "_note": "历史兼容模板。当前市场研究中心不维护软件资产/研发项目档案；未经用户明确要求，不使用本模板创建记录。",
   "id": "SW-000001",
   "name": "",
   "summary": "",
   "category": "",
-  "target_users": [],
-  "scenarios": [],
-  "core_features": [],
-  "platform": "Windows",
-  "technology": [],
-  "status": "待审核",
-  "store": {
-    "name": "Microsoft Store",
-    "url": "",
-    "listing_status": "unknown"
-  },
-  "monetization": {
-    "model": "unknown",
-    "free_features": [],
-    "paid_features": []
-  },
-  "duplicate_check": {
-    "status": "未查重",
-    "matched_records": [],
-    "notes": ""
-  },
-  "evidence": [],
-  "reviews": [],
-  "risks": [],
-  "related_ideas": [],
-  "project_id": "",
-  "created_date": "YYYY-MM-DD",
-  "updated_date": "YYYY-MM-DD",
-  "notes": ""
+  "status": "deprecated"
 }
