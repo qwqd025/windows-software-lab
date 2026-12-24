@@ -1,11 +1,14 @@
 {
   "schema_version": "2.0",
   "repository": "qwqd025/windows-software-lab",
-  "visibility": "private",
+  "visibility": "public",
   "purpose": "Windows 软件市场研究与创意筛选中心",
   "language": "zh-CN",
   "source_of_truth": true,
-  "research_modes": ["日常发现", "批量专项研究"],
+  "research_modes": [
+    "日常发现",
+    "批量专项研究"
+  ],
   "idea_screening": "平衡筛选",
   "scope": {
     "platform": "Windows",
@@ -35,7 +38,13 @@
     "competitor": "COMP-000001",
     "research": "RES-YYYYMMDD-001"
   },
-  "idea_statuses": ["新发现", "研究中", "值得推荐", "待观察", "已淘汰"],
+  "idea_statuses": [
+    "新发现",
+    "研究中",
+    "值得推荐",
+    "待观察",
+    "已淘汰"
+  ],
   "created_date": "2026-12-24",
   "last_updated": "2026-12-24"
 }
