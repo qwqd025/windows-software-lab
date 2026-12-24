@@ -1,6 +1,6 @@
 {
   "id": "IDEA-000002",
-  "title": "Windows 超长文件路径扫描与迁移预检工具",
+  "title": "长路径检测",
   "core_features": [
     "扫描指定目录并列出超长文件/文件夹路径",
     "按 Windows 文件资源管理器、Office、OneDrive/SharePoint 等目标场景提示兼容风险",
