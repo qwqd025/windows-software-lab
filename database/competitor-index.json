@@ -1,6 +1,80 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-24",
-  "total": 0,
-  "records": []
+  "total": 5,
+  "records": [
+    {
+      "id": "COMP-000001",
+      "title": "PDFeX",
+      "category": "PDF处理与文档自动化",
+      "status": "已核验",
+      "summary": "本地扫描 PDF 处理；OCR 文本/数字检索；页面提取与重组",
+      "updated_date": "2026-12-24",
+      "file": "database/records/competitors/COMP-000001.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "idea_ids": [
+        "IDEA-000001"
+      ]
+    },
+    {
+      "id": "COMP-000002",
+      "title": "NAPS2 (Not Another PDF Scanner)",
+      "category": "扫描与 OCR",
+      "status": "已核验",
+      "summary": "扫描仪采集与批量扫描；页面旋转、裁剪和排序；100 多种语言 OCR",
+      "updated_date": "2026-12-24",
+      "file": "database/records/competitors/COMP-000002.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "idea_ids": [
+        "IDEA-000001"
+      ]
+    },
+    {
+      "id": "COMP-000003",
+      "title": "PDF Arranger",
+      "category": "PDF页面整理",
+      "status": "已核验",
+      "summary": "合并 PDF；拆分 PDF；页面旋转与裁剪",
+      "updated_date": "2026-12-24",
+      "file": "database/records/competitors/COMP-000003.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "idea_ids": [
+        "IDEA-000001"
+      ]
+    },
+    {
+      "id": "COMP-000004",
+      "title": "Path Length Checker",
+      "category": "文件路径诊断",
+      "status": "已核验",
+      "summary": "递归扫描目录并列出完整路径长度；按最小/最大长度筛选；名称通配符筛选",
+      "updated_date": "2026-12-24",
+      "file": "database/records/competitors/COMP-000004.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "idea_ids": [
+        "IDEA-000002"
+      ]
+    },
+    {
+      "id": "COMP-000005",
+      "title": "Mouzi",
+      "category": "下载目录与文件自动整理",
+      "status": "已核验",
+      "summary": "监视下载目录和指定文件夹；按扩展名、名称、大小和日期规则整理；自动/手动/建议模式",
+      "updated_date": "2026-12-24",
+      "file": "database/records/competitors/COMP-000005.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "idea_ids": []
+    }
+  ]
 }
