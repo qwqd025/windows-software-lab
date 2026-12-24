@@ -1,0 +1,94 @@
+{
+  "id": "IDEA-000002",
+  "title": "Windows 文件路径兼容性检查助手",
+  "core_features": [
+    "扫描指定目录并列出超长文件/文件夹路径",
+    "按 Windows 文件资源管理器、Office、OneDrive/SharePoint 等目标场景提示兼容风险",
+    "支持输入目标根目录，预估迁移后的完整路径长度",
+    "生成可筛选、可导出的风险清单",
+    "提供批量缩短名称建议、执行前预览与撤销（安全改名能力需验证）"
+  ],
+  "category": "文件管理 / 系统辅助",
+  "status": "待观察",
+  "created_date": "2026-12-24",
+  "updated_date": "2026-12-24",
+  "research_ids": [
+    "RES-20261224-001"
+  ],
+  "competitor_ids": [
+    "COMP-000004"
+  ],
+  "target_users": [
+    "处理深层目录和大量文件的办公人员",
+    "迁移 OneDrive/SharePoint 或网络共享目录的 IT/行政人员",
+    "经常复制、归档大型目录的开发者和高级用户"
+  ],
+  "usage_scenarios": [
+    "复制文件夹前预检是否会触发目标路径过长错误",
+    "迁移到 OneDrive/SharePoint 前检查目标路径长度",
+    "定位造成复制、同步、打开或重命名失败的具体文件"
+  ],
+  "demand_evidence": [
+    {
+      "source": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/onedrive/what-are-file-path-length-limits",
+      "date": "页面抓取于 2026-12-24",
+      "evidence": "微软列出 Windows File Explorer/Office 等场景的路径长度限制，并指出不同平台和应用限制不同；证据等级 A。"
+    },
+    {
+      "source": "Reddit r/WindowsHelp",
+      "url": "https://www.reddit.com/r/WindowsHelp/comments/1r4nytk",
+      "date": "2026-02-14",
+      "evidence": "用户报告 Windows 11 复制文件夹时出现 Destination Path Too Long 错误；单个案例，证据等级 C。"
+    },
+    {
+      "source": "Super User",
+      "url": "https://superuser.com/questions/1867239/how-to-know-which-filepaths-are-causing-the-file-names-would-be-too-long-for",
+      "date": "2024-12-23",
+      "evidence": "用户询问如何定位导致复制失败的具体路径；答案建议使用脚本或 Path Length Checker，证据等级 B/C。"
+    }
+  ],
+  "duplicate_check": {
+    "status": "部分重叠",
+    "matched_ideas": [],
+    "matched_competitors": [
+      "COMP-000004"
+    ],
+    "notes": "仓库现有创意索引为空，未发现库内重复。Path Length Checker 已提供路径扫描、筛选和目标根目录替换模拟；候选产品需在多目标规则、迁移前预检、风险解释和安全批量改名方面形成明显差异。"
+  },
+  "expert_reviews": [
+    {
+      "role": "用户需求专家",
+      "conclusion": "问题真实但可能低频；迁移和共享文件场景比普通家庭用户更有价值，需验证发生频率。"
+    },
+    {
+      "role": "竞品分析专家",
+      "conclusion": "已有免费开源工具覆盖核心扫描功能，单纯做路径长度显示没有竞争力。"
+    },
+    {
+      "role": "商业分析专家",
+      "conclusion": "可能面向 IT/小企业迁移任务，但用户群偏窄，付费意愿未知；不适合直接按大众小工具规模评估。"
+    },
+    {
+      "role": "技术评估专家",
+      "conclusion": "路径扫描、目标路径长度估算可行；批量重命名必须有冲突检测、保留扩展名、撤销和权限错误处理。"
+    },
+    {
+      "role": "合规审核专家",
+      "conclusion": "本地扫描风险较低；若涉及 OneDrive/SharePoint 规则，应依据微软官方文档维护限制数据，不应声称能修改系统或绕过所有应用限制。"
+    },
+    {
+      "role": "质量审核专家",
+      "conclusion": "关键风险是低频需求和免费竞品；应先通过真实迁移场景验证，而非立即开发。"
+    }
+  ],
+  "score": null,
+  "decision": "待观察。保留为细分 IT/文件迁移场景候选，不作为当前优先推荐项目。",
+  "risks": [
+    "普通用户需求频率可能较低",
+    "存在成熟免费开源竞品",
+    "不同应用和云同步服务的路径限制并不一致，规则维护成本较高",
+    "批量改名若处理不当可能破坏用户文件引用关系"
+  ],
+  "next_action": "访谈 3–5 名做过 OneDrive/SharePoint/网络盘迁移的 IT 或办公人员，验证是否需要在扫描报告之外购买批量修复和迁移预检功能。"
+}
