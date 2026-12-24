@@ -1,6 +1,27 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-24",
-  "total": 0,
-  "records": []
+  "total": 1,
+  "records": [
+    {
+      "id": "RES-20261224-001",
+      "title": "Windows 软件市场跨品类日常发现与首轮创意筛选",
+      "category": "跨品类市场发现",
+      "status": "已完成",
+      "summary": "完成首轮跨品类扫描，形成 2 项候选创意、5 条竞品档案；均未达到直接立项标准。",
+      "updated_date": "2026-12-24",
+      "file": "research/daily/RES-20261224-001.md",
+      "idea_ids": [
+        "IDEA-000001",
+        "IDEA-000002"
+      ],
+      "competitor_ids": [
+        "COMP-000001",
+        "COMP-000002",
+        "COMP-000003",
+        "COMP-000004",
+        "COMP-000005"
+      ]
+    }
+  ]
 }
