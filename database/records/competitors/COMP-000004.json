@@ -1,0 +1,34 @@
+{
+  "id": "COMP-000004",
+  "name": "Path Length Checker",
+  "vendor": "Daniel Schroeder / 开源项目",
+  "category": "文件路径诊断",
+  "platforms": [
+    "Windows"
+  ],
+  "official_url": "https://github.com/deadlydog/PathLengthChecker",
+  "store_url": "",
+  "core_features": [
+    "递归扫描目录并列出完整路径长度",
+    "按最小/最大长度筛选",
+    "名称通配符筛选",
+    "模拟替换根目录以计算目标路径长度",
+    "GUI 与 CLI"
+  ],
+  "pricing_evidence": [
+    "MIT 许可证开源免费。"
+  ],
+  "user_feedback_evidence": [
+    "公开问答中有用户询问如何定位导致 Windows 目标路径过长的具体文件；属于有限样本需求信号。"
+  ],
+  "checked_date": "2026-12-24",
+  "source_urls": [
+    "https://github.com/deadlydog/PathLengthChecker",
+    "https://www.reddit.com/r/WindowsHelp/comments/1r4nytk",
+    "https://superuser.com/questions/1867239/how-to-know-which-filepaths-are-causing-the-file-names-would-be-too-long-for"
+  ],
+  "related_ideas": [
+    "IDEA-000002"
+  ],
+  "notes": "IDEA-000002 的直接竞品。核心是扫描和报告路径长度；是否存在足够商业价值的安全批量修复工作流，仍需验证。"
+}
