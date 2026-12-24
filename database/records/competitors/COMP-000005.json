@@ -1,0 +1,34 @@
+{
+  "id": "COMP-000005",
+  "name": "Mouzi",
+  "vendor": "独立开发者",
+  "category": "下载目录与文件自动整理",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "official_url": "https://mouzi.cc/",
+  "store_url": "",
+  "core_features": [
+    "监视下载目录和指定文件夹",
+    "按扩展名、名称、大小和日期规则整理",
+    "自动/手动/建议模式",
+    "执行前预览",
+    "历史记录与撤销",
+    "本地处理"
+  ],
+  "pricing_evidence": [
+    "官方项目免费开源，MIT 许可证；Microsoft Store 版本可用于支持开发者，具体商店售价本轮未核实。"
+  ],
+  "user_feedback_evidence": [
+    "项目公开介绍显示该类下载目录整理工具有持续开发和社区关注；GitHub 页面显示约 1.1k stars（抓取时数据，可能变化），不代表付费用户或实际销量。"
+  ],
+  "checked_date": "2026-12-24",
+  "source_urls": [
+    "https://mouzi.cc/",
+    "https://mouzi.cc/features",
+    "https://github.com/hsr88/mouzi"
+  ],
+  "related_ideas": [],
+  "notes": "下载目录自动整理方向的重要竞品。该方向已存在成熟免费方案，不建议仅复制规则分类、托盘运行、预览和撤销功能。"
+}
