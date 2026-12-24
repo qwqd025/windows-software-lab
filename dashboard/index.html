@@ -1,42 +1,111 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>Windows Software Lab · 个人研发工作台</title>
+<title>Windows Software Lab · 市场研究工作台</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#263450;--text:#edf3ff;--muted:#9aabc6;--blue:#7da7ff;--green:#64d6ad;--amber:#f4c56a}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#182b50 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
-.wrap{max-width:1180px;margin:auto;padding:34px 22px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:13px}.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#78a6ff,#6ad8b2);display:grid;place-items:center;color:#071323;font-weight:900;font-size:20px}.eyebrow{font-size:12px;color:var(--green);letter-spacing:.13em;text-transform:uppercase}.title{font-size:27px;font-weight:750;letter-spacing:-.03em}.sub{color:var(--muted);font-size:13px}.privacy{border:1px solid #28634f;color:#91e8c5;background:#102b27;border-radius:99px;padding:7px 12px;font-size:12px}
-.hero{margin:30px 0 22px;padding:25px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,#172746,#121a2d 65%);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.hero h1{font-size:22px;margin:0 0 5px}.hero p{margin:0;color:var(--muted);max-width:680px}.btn{border:1px solid #45618e;border-radius:10px;background:#243b61;color:white;padding:10px 14px;cursor:pointer;font:inherit}.btn:hover{background:#2e4d7b}.btn.secondary{background:#17243b;border-color:var(--line);color:#c7d5ed}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:rgba(18,26,45,.92);border:1px solid var(--line);border-radius:16px;padding:18px}.metric{font-size:29px;font-weight:750;letter-spacing:-.04em;margin:8px 0 2px}.label{color:var(--muted);font-size:13px}.section{margin-top:25px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.section h2{font-size:17px;margin:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #202d45}.row:last-child{border:0}.muted{color:var(--muted)}.status{display:inline-block;border-radius:99px;padding:3px 9px;background:#1d2c46;color:#bdd0f2;font-size:12px}.notice{color:var(--amber);background:#302719;border:1px solid #5c4827;border-radius:12px;padding:12px 14px;font-size:13px;margin-top:14px}
-.imports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.import{border:1px dashed #405477;border-radius:12px;padding:14px}.import label{display:block;font-weight:650;margin-bottom:6px}.import input{width:100%;font-size:12px;color:var(--muted)}.empty{padding:22px;text-align:center;color:var(--muted)}footer{margin-top:28px;color:#7385a4;font-size:12px;text-align:center}
-@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.imports{grid-template-columns:1fr 1fr}}@media(max-width:520px){.wrap{padding:22px 14px}.grid{grid-template-columns:1fr 1fr}.title{font-size:22px}.imports{grid-template-columns:1fr}.hero{padding:19px}}
-</style></head>
-<body><div class="wrap">
-<header class="top"><div class="brand"><div class="mark">W</div><div><div class="eyebrow">Private workspace · Local only</div><div class="title">Windows Software Lab</div><div class="sub">个人软件研发中心 · 数据仅在当前浏览器本地读取</div></div></div><div class="privacy">🔒 私有仓库 · 不公开部署</div></header>
-<section class="hero"><div><h1>研发数据总览</h1><p>导入私有仓库中的 JSON 索引，即可查看软件资产、创意储备和竞品研究。此页面不会上传、保存或修改你的数据。</p></div><button class="btn secondary" id="clear">清除当前页面数据</button></section>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#293752;--text:#edf3ff;--muted:#9aabc6;--blue:#86adff;--green:#69d9b2;--amber:#f3c56e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#182b50 0,transparent 42%),var(--bg);color:var(--text);font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1240px;margin:auto;padding:30px 20px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:13px}.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#78a6ff,#6ad8b2);display:grid;place-items:center;color:#071323;font-weight:900;font-size:20px}.eyebrow{font-size:11px;color:var(--green);letter-spacing:.13em;text-transform:uppercase}.title{font-size:25px;font-weight:750}.sub,.muted{color:var(--muted);font-size:12px}.privacy{border:1px solid #28634f;color:#91e8c5;background:#102b27;border-radius:99px;padding:6px 11px;font-size:12px}
+.hero{margin:25px 0 18px;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#172746,#121a2d 65%);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.hero h1{font-size:21px;margin:0 0 4px}.hero p{margin:0;color:var(--muted);max-width:760px}.btn{border:1px solid #45618e;border-radius:9px;background:#243b61;color:white;padding:9px 13px;cursor:pointer;font:inherit}.btn:hover{background:#2e4d7b}.btn.secondary{background:#17243b;border-color:var(--line);color:#c7d5ed}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card,.panel{background:rgba(18,26,45,.94);border:1px solid var(--line);border-radius:15px;padding:16px}.metric{font-size:28px;font-weight:750;margin:5px 0 0}.label{color:var(--muted);font-size:12px}.section{margin-top:22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:10px}.section h2{font-size:16px;margin:0}
+.imports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.import{border:1px dashed #405477;border-radius:11px;padding:12px}.import label{display:block;font-weight:650;margin-bottom:6px}.import input{width:100%;font-size:12px;color:var(--muted)}
+.notice{color:var(--amber);background:#302719;border:1px solid #5c4827;border-radius:11px;padding:10px 12px;font-size:12px;margin-top:10px}
+.controls{display:grid;grid-template-columns:minmax(220px,1.5fr) repeat(3,minmax(140px,1fr));gap:10px}.controls input,.controls select{width:100%;border:1px solid #354664;border-radius:9px;background:#0e1729;color:var(--text);padding:10px;font:inherit;min-width:0}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.tab{border:1px solid var(--line);background:#111c30;color:#cbd8ed;border-radius:99px;padding:6px 12px;cursor:pointer}.tab.active{background:#28436c;border-color:#5276ad;color:white}
+.results-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.item{background:#111a2c;border:1px solid #293752;border-radius:13px;padding:15px;min-width:0}.item-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.item h3{font-size:15px;margin:0 0 5px;overflow-wrap:anywhere}.pill{display:inline-block;white-space:nowrap;border-radius:99px;padding:3px 8px;background:#1d2c46;color:#bdd0f2;font-size:11px}.item p{margin:8px 0;color:#c3d0e6;overflow-wrap:anywhere}.meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.empty{padding:25px;text-align:center;color:var(--muted);grid-column:1/-1}.foot{margin-top:25px;color:#7385a4;font-size:11px;text-align:center}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.results{grid-template-columns:1fr}}
+@media(max-width:540px){.wrap{padding:20px 13px}.title{font-size:21px}.imports,.controls{grid-template-columns:1fr}.hero{padding:17px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="mark">W</div><div><div class="eyebrow">Private · Local · Read only</div><div class="title">Windows Software Lab</div><div class="sub">Windows 软件市场研究与创意筛选中心</div></div></div><div class="privacy">🔒 私有仓库 · 本地只读</div></header>
+<section class="hero"><div><h1>市场机会总览</h1><p>导入创意、竞品和研究索引，查看积累的市场机会。支持关键词搜索、类别与状态筛选；页面不会上传、保存或修改任何仓库数据。</p></div><button class="btn secondary" id="clear">清除当前页面数据</button></section>
 <section class="grid">
-<div class="card"><div class="label">软件总数</div><div class="metric" id="softwareCount">—</div><div class="sub" id="softwareHint">等待导入软件索引</div></div>
-<div class="card"><div class="label">创意总数</div><div class="metric" id="ideaCount">—</div><div class="sub">创意数据库</div></div>
-<div class="card"><div class="label">竞品总数</div><div class="metric" id="competitorCount">—</div><div class="sub">竞品数据库</div></div>
-<div class="card"><div class="label">数据更新时间</div><div class="metric" style="font-size:18px" id="updated">—</div><div class="sub">以导入的索引为准</div></div></section>
-<section class="section"><div class="section-head"><h2>导入数据库索引</h2><span class="sub">选择对应 JSON 文件</span></div><div class="panel imports">
-<div class="import"><label for="softwareFile">软件索引</label><input id="softwareFile" type="file" accept=".json,application/json"></div>
-<div class="import"><label for="ideaFile">创意索引</label><input id="ideaFile" type="file" accept=".json,application/json"></div>
-<div class="import"><label for="competitorFile">竞品索引</label><input id="competitorFile" type="file" accept=".json,application/json"></div></div>
-<div class="notice" id="inventoryNotice">初始化状态：历史软件清单尚未导入。用户此前说明已有约 60 至 70 款通过审核的软件；当前空索引不代表没有既有软件。</div></section>
-<section class="section"><div class="section-head"><h2>软件状态分布</h2><span class="sub">根据已导入的软件索引统计</span></div><div class="panel" id="statusList"><div class="empty">导入软件索引后显示统计</div></div></section>
-<section class="section"><div class="section-head"><h2>最近导入的数据</h2><span class="sub">当前页面临时展示</span></div><div class="panel" id="recent"><div class="empty">尚未导入数据</div></div></section>
-<footer>Windows Software Lab · 本地静态工作台 · 不使用网络请求 · 不会修改源文件</footer></div>
+<div class="card"><div class="label">软件创意</div><div class="metric" id="ideaCount">—</div><div class="sub">创意索引</div></div>
+<div class="card"><div class="label">竞品资料</div><div class="metric" id="competitorCount">—</div><div class="sub">竞品索引</div></div>
+<div class="card"><div class="label">市场研究</div><div class="metric" id="researchCount">—</div><div class="sub">研究索引</div></div>
+<div class="card"><div class="label">当前筛选结果</div><div class="metric" id="visibleCount">0</div><div class="sub" id="updated">等待导入数据</div></div>
+</section>
+<section class="section"><div class="section-head"><h2>导入数据库索引</h2><span class="sub">从本地仓库选择 JSON 文件</span></div><div class="panel imports">
+<div class="import"><label for="ideaFile">软件创意索引</label><input id="ideaFile" type="file" accept=".json,application/json"></div>
+<div class="import"><label for="competitorFile">竞品索引</label><input id="competitorFile" type="file" accept=".json,application/json"></div>
+<div class="import"><label for="researchFile">市场研究索引</label><input id="researchFile" type="file" accept=".json,application/json"></div>
+</div><div class="notice" id="notice">尚未导入数据。请分别选择对应索引；可只导入需要查看的数据。</div></section>
+<section class="section"><div class="section-head"><h2>数据检索</h2><span class="sub">只筛选已导入的索引记录</span></div><div class="panel">
+<div class="controls">
+<input id="query" type="search" placeholder="搜索名称、核心功能、摘要、关键词…">
+<select id="kind"><option value="all">全部类型</option><option value="idea">软件创意</option><option value="competitor">竞品</option><option value="research">市场研究</option></select>
+<select id="category"><option value="all">全部类别</option></select>
+<select id="status"><option value="all">全部状态</option></select>
+</div>
+<div class="tabs"><button class="tab active" data-kind="all">全部</button><button class="tab" data-kind="idea">创意</button><button class="tab" data-kind="competitor">竞品</button><button class="tab" data-kind="research">研究</button></div>
+<div class="results-head"><strong>检索结果</strong><span class="sub" id="resultSummary">0 条记录</span></div>
+<div class="results" id="results"><div class="empty">导入索引后显示记录</div></div>
+</div></section>
+<footer class="foot">Windows Software Lab · 本地静态工作台 · 无网络请求 · 不修改源文件 · 不管理软件研发流程</footer>
+</main>
 <script>
-const state={software:null,ideas:null,competitors:null};const $=id=>document.getElementById(id);const records=data=>Array.isArray(data?.records)?data.records:[];
-function metric(id,v){$(id).textContent=Number.isFinite(v)?String(v):"—"}
-function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function render(){const s=state.software,i=state.ideas,c=state.competitors;metric("softwareCount",s?(s.total??records(s).length):NaN);metric("ideaCount",i?(i.total??records(i).length):NaN);metric("competitorCount",c?(c.total??records(c).length):NaN);$("updated").textContent=[s?.last_updated,i?.last_updated,c?.last_updated].filter(Boolean).sort().at(-1)||"—";$("softwareHint").textContent=s?.inventory_status||(s?"索引已载入":"等待导入软件索引");if(s?.inventory_status)$("inventoryNotice").textContent=s.inventory_status;
-const counts={};records(s).forEach(x=>{const k=x.status||"未标注";counts[k]=(counts[k]||0)+1});$("statusList").innerHTML=Object.keys(counts).length?Object.entries(counts).map(([k,v])=>'<div class="row"><span>'+esc(k)+'</span><strong>'+v+'</strong></div>').join(""):'<div class="empty">暂无软件记录或尚未导入</div>';
-const latest=[...records(s).map(x=>({...x,_type:"软件"})),...records(i).map(x=>({...x,_type:"创意"}))].slice(-8).reverse();$("recent").innerHTML=latest.length?latest.map(x=>'<div class="row"><span><strong>'+esc(x.name||x.title||x.id||"未命名")+'</strong><div class="sub">'+esc(x._type)+' · '+esc(x.id||"无编号")+'</div></span><span class="status">'+esc(x.status||"未标注")+'</span></div>').join(""):'<div class="empty">尚未导入记录</div>'}
-async function load(input,key){const f=input.files?.[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!data||typeof data!=="object"||!Array.isArray(data.records))throw Error("缺少 records 数组");state[key]=data;render()}catch(e){alert("导入失败："+e.message);input.value=""}}
-$("softwareFile").addEventListener("change",e=>load(e.target,"software"));$("ideaFile").addEventListener("change",e=>load(e.target,"ideas"));$("competitorFile").addEventListener("change",e=>load(e.target,"competitors"));
-$("clear").addEventListener("click",()=>{state.software=state.ideas=state.competitors=null;["softwareFile","ideaFile","competitorFile"].forEach(id=>$(id).value="");render();$("inventoryNotice").textContent="已清除当前页面数据。历史软件清单尚未导入。"});render();
-</script></body></html>
+"use strict";
+const state={idea:null,competitor:null,research:null};
+const $=id=>document.getElementById(id);
+const arr=x=>Array.isArray(x)?x:[];
+const text=x=>x==null?"":Array.isArray(x)?x.map(text).join("、"):typeof x==="object"?JSON.stringify(x):String(x);
+const esc=x=>text(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function records(kind){return arr(state[kind]?.records).map(r=>({...r,_kind:kind}));}
+function allRecords(){return [...records("idea"),...records("competitor"),...records("research")];}
+function kindName(k){return ({idea:"软件创意",competitor:"竞品",research:"市场研究"})[k]||"其他";}
+function getTitle(r){return r.title||r.name||r.topic||r.theme||r.id||"未命名记录";}
+function getSummary(r){return r.core_features||r.summary||r.abstract||r.problem||r.description||r.notes||r.key_findings||"";}
+function getCategory(r){return r.category||r.software_category||r.type||"";}
+function getStatus(r){return r.status||r.decision||"";}
+function renderStats(){
+$("ideaCount").textContent=state.idea?arr(state.idea.records).length:"—";
+$("competitorCount").textContent=state.competitor?arr(state.competitor.records).length:"—";
+$("researchCount").textContent=state.research?arr(state.research.records).length:"—";
+const dates=[state.idea?.last_updated,state.competitor?.last_updated,state.research?.last_updated].filter(Boolean).sort();
+$("updated").textContent=dates.length?"索引更新："+dates[dates.length-1]:"等待导入数据";
+}
+function updateOptions(){
+const rs=allRecords(),cats=[...new Set(rs.map(getCategory).filter(Boolean))].sort(),sts=[...new Set(rs.map(getStatus).filter(Boolean))].sort();
+const oldC=$("category").value,oldS=$("status").value;
+$("category").innerHTML='<option value="all">全部类别</option>'+cats.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
+$("status").innerHTML='<option value="all">全部状态</option>'+sts.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join("");
+if(cats.includes(oldC))$("category").value=oldC;if(sts.includes(oldS))$("status").value=oldS;
+}
+function render(){
+renderStats();updateOptions();
+const q=$("query").value.trim().toLowerCase(),kind=$("kind").value,cat=$("category").value,status=$("status").value;
+const filtered=allRecords().filter(r=>{
+if(kind!=="all"&&r._kind!==kind)return false;
+if(cat!=="all"&&getCategory(r)!==cat)return false;
+if(status!=="all"&&getStatus(r)!==status)return false;
+if(q&&!JSON.stringify(r).toLowerCase().includes(q))return false;
+return true;
+});
+$("visibleCount").textContent=filtered.length;$("resultSummary").textContent=filtered.length+" 条记录";
+$("results").innerHTML=filtered.length?filtered.map(r=>{
+const title=getTitle(r),summary=getSummary(r),category=getCategory(r),statusText=getStatus(r),date=r.updated_date||r.checked_date||r.research_date||r.created_date||r.date||"";
+const ids=[r.id,...arr(r.research_ids),...arr(r.competitor_ids),...arr(r.related_ideas)].filter(Boolean);
+return '<article class="item"><div class="item-top"><div><h3>'+esc(title)+'</h3><div class="muted">'+esc(r.id||"无编号")+' · '+kindName(r._kind)+'</div></div><span class="pill">'+esc(statusText||kindName(r._kind))+'</span></div><p>'+esc(summary||"暂无摘要")+'</p><div class="meta">'+(category?'<span class="pill">'+esc(category)+'</span>':"")+(date?'<span class="pill">'+esc(date)+'</span>':"")+(r.file?'<span class="pill">档案：'+esc(r.file)+'</span>':"")+'</div></article>';
+}).join(""):'<div class="empty">'+(allRecords().length?"没有符合筛选条件的记录":"尚未导入记录")+'</div>';
+$("notice").textContent="已载入 "+(state.idea?"创意":"")+" "+(state.competitor?"竞品":"")+" "+(state.research?"研究":"")+" 索引。共 "+allRecords().length+" 条记录；仅在当前页面临时读取。";
+}
+async function loadFile(input,key){
+const file=input.files&&input.files[0];if(!file)return;
+try{const data=JSON.parse(await file.text());if(!data||typeof data!=="object"||!Array.isArray(data.records))throw new Error("文件必须包含 records 数组");
+const ids=data.records.map(x=>x&&x.id).filter(Boolean);if(new Set(ids).size!==ids.length)throw new Error("发现重复 ID，请先检查索引");
+state[key]=data;render();
+}catch(e){alert("导入失败："+e.message);input.value="";}
+}
+$("ideaFile").addEventListener("change",e=>loadFile(e.target,"idea"));
+$("competitorFile").addEventListener("change",e=>loadFile(e.target,"competitor"));
+$("researchFile").addEventListener("change",e=>loadFile(e.target,"research"));
+["query","kind","category","status"].forEach(id=>$(id).addEventListener(id==="query"?"input":"change",render));
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");$("kind").value=b.dataset.kind;render();}));
+$("clear").addEventListener("click",()=>{state.idea=state.competitor=state.research=null;["ideaFile","competitorFile","researchFile"].forEach(id=>$(id).value="");$("query").value="";$("kind").value=$("category").value=$("status").value="all";render();$("notice").textContent="已清除当前页面数据。"});
+render();
+</script>
+</body></html>
