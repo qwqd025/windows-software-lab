@@ -1,12 +1,21 @@
-# 本地只读工作台
+# GitHub Pages 只读工作台
 
-本工作台是本地静态网页，不使用 GitHub Pages、服务器、API 服务或 GitHub Actions。
+工作台用于展示 Windows 软件市场研究与创意数据库。
 
-打开 `index.html`，手动导入以下 JSON 索引：
+## 线上使用
+打开：https://qwqd025.github.io/windows-software-lab/
+
+GitHub Pages 从 `main` 分支的 `/(root)` 发布。根目录 `index.html` 会进入 `dashboard/index.html`。
+
+工作台自动读取以下公开 JSON：
 - `database/idea-index.json`：软件创意
 - `database/competitor-index.json`：竞品资料
 - `database/research-index.json`：市场研究
 
-支持数据查看、关键词搜索、类别/状态筛选和基础统计。页面只读取当前会话中用户选择的文件，不上传、不写回、不持久化，也不会自动访问整个仓库目录。更新仓库数据后，重新选择对应 JSON 文件即可刷新。
+## 功能
+支持查看、关键词搜索、类别/状态筛选和基础统计。点击“重新加载仓库数据”可重新读取最新索引。自动读取失败或离线时，可手动选择本地 JSON 文件。
 
-工作台只负责展示。新增、修改、删除记录必须通过 ChatGPT 对话和 GitHub 仓库文件完成。
+## 数据边界
+网页只读取公开仓库文件，不上传、不写回、不持久化正式数据。新增、修改记录必须通过 ChatGPT 网页普通对话与 GitHub 仓库协作完成，并更新索引及 history。
+
+不使用 GitHub Actions、服务器或 API 服务。工作台是静态网页。
