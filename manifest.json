@@ -5,46 +5,50 @@
   "purpose": "Windows 软件市场研究与创意筛选中心",
   "language": "zh-CN",
   "source_of_truth": true,
-  "research_modes": [
-    "日常发现",
-    "批量专项研究"
-  ],
+  "research_modes": ["日常发现", "批量专项研究"],
   "idea_screening": "平衡筛选",
   "scope": {
     "platform": "Windows",
     "categories": "不限制软件类别",
     "target_developers": "个人或小团队"
   },
+  "collaboration": {
+    "interface": "ChatGPT 网页普通对话框",
+    "repository": "GitHub",
+    "experts": "按任务调用的对话职责，由总指挥统一汇总",
+    "write_results_to_repository": true
+  },
   "automation": {
     "github_actions": false,
-    "github_pages": false,
+    "github_pages": true,
     "server": false,
     "api_service": false,
     "local_dashboard": true
   },
   "dashboard": {
+    "entry": "index.html",
     "path": "dashboard/index.html",
-    "mode": "local_browser_read_only",
-    "imports": [
+    "mode": "github_pages_read_only",
+    "data_sources": [
       "database/idea-index.json",
       "database/competitor-index.json",
       "database/research-index.json"
     ],
-    "external_network_required": false,
+    "auto_load": true,
+    "manual_import_fallback": true,
     "writes_data": false
+  },
+  "pages": {
+    "source_branch": "main",
+    "source_directory": "/(root)",
+    "url": "https://qwqd025.github.io/windows-software-lab/"
   },
   "id_sequences": {
     "idea": "IDEA-000001",
     "competitor": "COMP-000001",
     "research": "RES-YYYYMMDD-001"
   },
-  "idea_statuses": [
-    "新发现",
-    "研究中",
-    "值得推荐",
-    "待观察",
-    "已淘汰"
-  ],
+  "idea_statuses": ["新发现", "研究中", "值得推荐", "待观察", "已淘汰"],
   "created_date": "2026-12-24",
   "last_updated": "2026-12-24"
 }
