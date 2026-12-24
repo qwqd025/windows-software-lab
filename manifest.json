@@ -1,34 +1,41 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "repository": "qwqd025/windows-software-lab",
   "visibility": "private",
-  "purpose": "个人 Windows 软件研发、市场研究、创意筛选与项目生命周期管理",
+  "purpose": "Windows 软件市场研究与创意筛选中心",
   "language": "zh-CN",
   "source_of_truth": true,
+  "research_modes": ["日常发现", "批量专项研究"],
+  "idea_screening": "平衡筛选",
+  "scope": {
+    "platform": "Windows",
+    "categories": "不限制软件类别",
+    "target_developers": "个人或小团队"
+  },
   "automation": {
     "github_actions": false,
+    "github_pages": false,
     "server": false,
     "api_service": false,
-    "local_build_by_user": true
+    "local_dashboard": true
   },
   "dashboard": {
     "path": "dashboard/index.html",
-    "mode": "local_browser",
-    "github_pages": false,
-    "external_network_required": false
+    "mode": "local_browser_read_only",
+    "imports": [
+      "database/idea-index.json",
+      "database/competitor-index.json",
+      "database/research-index.json"
+    ],
+    "external_network_required": false,
+    "writes_data": false
   },
   "id_sequences": {
-    "software": "SW-000001",
     "idea": "IDEA-000001",
     "competitor": "COMP-000001",
-    "research": "RES-YYYYMMDD-001",
-    "project": "PRJ-000001"
+    "research": "RES-YYYYMMDD-001"
   },
-  "inventory": {
-    "historical_software_count": null,
-    "historical_software_imported": false,
-    "note": "用户此前说明已有约60至70款通过审核的软件；准确清单尚未导入。完成清单导入和查重前，不得将历史软件视为不存在。"
-  },
+  "idea_statuses": ["新发现", "研究中", "值得推荐", "待观察", "已淘汰"],
   "created_date": "2026-12-24",
   "last_updated": "2026-12-24"
 }
