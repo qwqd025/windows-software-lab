@@ -1,0 +1,31 @@
+{
+  "id": "COMP-000006",
+  "name": "Rons Data Compare",
+  "vendor": "Rons Place Software",
+  "category": "CSV 表格数据比较与同步",
+  "platforms": ["Windows"],
+  "official_url": "https://www.ronsplace.eu/products/ronsdatacompare",
+  "store_url": "",
+  "core_features": [
+    "按映射列和一个或多个键列匹配两份 CSV 的记录",
+    "比较新增、删除、行级和单元格差异",
+    "预览差异并按行、列或单元格同步更新",
+    "支持分隔符自动识别、编辑、撤销和重做",
+    "提供免费 Lite 版本及付费 Pro 版本"
+  ],
+  "pricing_evidence": [
+    "官方功能页在核查时显示 Lite 免费、Pro 标价 20 美元；另一官方地区产品页显示 30 美元，价格可能因地区或页面版本不同，购买前需复核。"
+  ],
+  "user_feedback_evidence": [
+    "厂商 2026-11-04 发布公告称产品源自客户对 CSV 导出版本差异和数据同步的需求；这是厂商自述，不是独立用户调查。"
+  ],
+  "checked_date": "2026-12-24",
+  "source_urls": [
+    "https://www.ronsplace.eu/products/ronsdatacompare",
+    "https://www.ronsplace.eu/articles/page/rons-data-compare/general/getting-started-with-data-compare",
+    "https://www.ronsplace.ca/products/ronsdatacompare/features",
+    "https://www.ronsplace.ca/blog/page/2026/11/04/announcing--rons-data-compare"
+  ],
+  "related_ideas": [],
+  "notes": "本轮 CSV 数据对比方向的直接竞品。官方文档已覆盖键列映射、记录匹配、行列单元格差异、预览和双向同步。当前仓库创意档案中未发现同类创意，但竞品成熟度较高，不能据此建立新创意。"
+}
