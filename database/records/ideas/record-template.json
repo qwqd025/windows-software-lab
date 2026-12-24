@@ -1,24 +1,25 @@
 {
   "id": "IDEA-000001",
   "title": "",
-  "problem": "",
+  "core_features": [],
+  "category": "",
+  "status": "新发现",
+  "created_date": "YYYY-MM-DD",
+  "updated_date": "YYYY-MM-DD",
+  "research_ids": [],
+  "competitor_ids": [],
   "target_users": [],
   "usage_scenarios": [],
-  "current_alternatives": [],
   "demand_evidence": [],
-  "competitors": [],
   "duplicate_check": {
-    "status": "未完成",
-    "matched_software": [],
+    "status": "待核验",
     "matched_ideas": [],
-    "notes": "历史软件清单未完整导入时不得标记全库查重通过"
+    "matched_competitors": [],
+    "notes": ""
   },
   "expert_reviews": [],
   "score": null,
-  "decision": "补充调查",
-  "status": "新建",
+  "decision": "",
   "risks": [],
-  "created_date": "YYYY-MM-DD",
-  "updated_date": "YYYY-MM-DD",
   "next_action": ""
 }
