@@ -1,0 +1,34 @@
+{
+  "id": "COMP-000001",
+  "name": "PDFeX",
+  "vendor": "独立开发者",
+  "category": "PDF处理与文档自动化",
+  "platforms": [
+    "Windows"
+  ],
+  "official_url": "https://www.pdfex.co.uk/",
+  "store_url": "",
+  "core_features": [
+    "本地扫描 PDF 处理",
+    "OCR 文本/数字检索",
+    "页面提取与重组",
+    "PDF 合并与压缩",
+    "扫描表格转 Excel"
+  ],
+  "pricing_evidence": [
+    "开发者公开介绍提供免费试用；具体正式售价本轮未核实。"
+  ],
+  "user_feedback_evidence": [
+    "开发者描述其源于大型扫描文件拆分、已处理页面反复出现、保密文档不能使用在线 OCR 等工作痛点；当前资料主要来自开发者自述，尚非独立用户评价。"
+  ],
+  "checked_date": "2026-12-24",
+  "source_urls": [
+    "https://www.pdfex.co.uk/",
+    "https://www.reddit.com/r/documentAutomation/comments/1w529lf",
+    "https://www.reddit.com/r/PDFeX/comments/1w7x3ac"
+  ],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "notes": "IDEA-000001 的直接竞品。功能范围已较广，不能把常规 OCR、拆分、合并、压缩当作差异化。需要进一步实测边界识别、批量命名、工作流复核等细节。"
+}
