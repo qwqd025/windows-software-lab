@@ -1,27 +1,9 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-24",
-  "total": 1,
+  "total": 2,
   "records": [
-    {
-      "id": "RES-20261224-001",
-      "title": "Windows 小型工具市场首轮需求与竞品调研",
-      "category": "跨品类市场发现",
-      "status": "已完成",
-      "summary": "扫描文件管理、扫描文档处理等方向的用户痛点与现有产品，形成 2 项候选软件创意和 5 个竞品档案；当前证据不足以支持立即立项。",
-      "updated_date": "2026-12-24",
-      "file": "research/daily/RES-20261224-001.md",
-      "idea_ids": [
-        "IDEA-000001",
-        "IDEA-000002"
-      ],
-      "competitor_ids": [
-        "COMP-000001",
-        "COMP-000002",
-        "COMP-000003",
-        "COMP-000004",
-        "COMP-000005"
-      ]
-    }
+    {"id":"RES-20261224-001","title":"Windows 小型工具市场首轮需求与竞品调研","category":"跨品类市场发现","status":"已完成","summary":"扫描文件管理、扫描文档处理等方向的用户痛点与现有产品，形成 2 项候选软件创意和 5 个竞品档案；当前证据不足以支持立即立项。","updated_date":"2026-12-24","file":"research/daily/RES-20261224-001.md","idea_ids":["IDEA-000001","IDEA-000002"],"competitor_ids":["COMP-000001","COMP-000002","COMP-000003","COMP-000004","COMP-000005"]},
+    {"id":"RES-20261224-002","title":"Windows CSV 导出数据核对与差异分析需求研究","category":"办公数据处理","status":"已完成","summary":"调查两份 CSV/表格导出数据的记录匹配与差异核对需求；发现真实问题线索，但 Rons Data Compare、Beyond Compare 等已覆盖核心流程，本轮不新增创意。","updated_date":"2026-12-24","file":"research/daily/RES-20261224-002.md","idea_ids":[],"competitor_ids":["COMP-000006"]}
   ]
 }
