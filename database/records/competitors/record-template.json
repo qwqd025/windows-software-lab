@@ -2,7 +2,8 @@
   "id": "COMP-000001",
   "name": "",
   "vendor": "",
-  "platforms": [],
+  "category": "",
+  "platforms": ["Windows"],
   "official_url": "",
   "store_url": "",
   "core_features": [],
@@ -10,6 +11,6 @@
   "user_feedback_evidence": [],
   "checked_date": "YYYY-MM-DD",
   "source_urls": [],
-  "related_software": [],
+  "related_ideas": [],
   "notes": ""
 }
