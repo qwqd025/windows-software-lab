@@ -1,0 +1,35 @@
+{
+  "id": "SW-000001",
+  "name": "",
+  "summary": "",
+  "category": "",
+  "target_users": [],
+  "scenarios": [],
+  "core_features": [],
+  "platform": "Windows",
+  "technology": [],
+  "status": "待审核",
+  "store": {
+    "name": "Microsoft Store",
+    "url": "",
+    "listing_status": "unknown"
+  },
+  "monetization": {
+    "model": "unknown",
+    "free_features": [],
+    "paid_features": []
+  },
+  "duplicate_check": {
+    "status": "未查重",
+    "matched_records": [],
+    "notes": ""
+  },
+  "evidence": [],
+  "reviews": [],
+  "risks": [],
+  "related_ideas": [],
+  "project_id": "",
+  "created_date": "YYYY-MM-DD",
+  "updated_date": "YYYY-MM-DD",
+  "notes": ""
+}
