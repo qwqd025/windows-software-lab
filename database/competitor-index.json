@@ -8,7 +8,7 @@
       "title": "PDFeX",
       "category": "PDF处理与文档自动化",
       "status": "已核验",
-      "summary": "本地扫描 PDF 处理；OCR 文本/数字检索；页面提取与重组",
+      "summary": "本地处理扫描 PDF，支持文字与数字识别检索、页面提取重组、合并压缩及扫描表格转电子表格。",
       "updated_date": "2026-12-24",
       "file": "database/records/competitors/COMP-000001.json",
       "research_ids": [
@@ -23,7 +23,7 @@
       "title": "NAPS2 (Not Another PDF Scanner)",
       "category": "扫描与 OCR",
       "status": "已核验",
-      "summary": "扫描仪采集与批量扫描；页面旋转、裁剪和排序；100 多种语言 OCR",
+      "summary": "连接扫描仪进行批量扫描，支持页面旋转裁剪排序、多语言文字识别，并生成可搜索 PDF。",
       "updated_date": "2026-12-24",
       "file": "database/records/competitors/COMP-000002.json",
       "research_ids": [
@@ -38,7 +38,7 @@
       "title": "PDF Arranger",
       "category": "PDF页面整理",
       "status": "已核验",
-      "summary": "合并 PDF；拆分 PDF；页面旋转与裁剪",
+      "summary": "通过拖放页面合并或拆分 PDF，并可旋转、裁剪和调整页面顺序。",
       "updated_date": "2026-12-24",
       "file": "database/records/competitors/COMP-000003.json",
       "research_ids": [
@@ -53,7 +53,7 @@
       "title": "Path Length Checker",
       "category": "文件路径诊断",
       "status": "已核验",
-      "summary": "递归扫描目录并列出完整路径长度；按最小/最大长度筛选；名称通配符筛选",
+      "summary": "扫描文件夹并列出完整路径长度，支持长度筛选、名称筛选及模拟更换目标根目录后的路径长度。",
       "updated_date": "2026-12-24",
       "file": "database/records/competitors/COMP-000004.json",
       "research_ids": [
@@ -68,7 +68,7 @@
       "title": "Mouzi",
       "category": "下载目录与文件自动整理",
       "status": "已核验",
-      "summary": "监视下载目录和指定文件夹；按扩展名、名称、大小和日期规则整理；自动/手动/建议模式",
+      "summary": "监视下载目录或指定文件夹，按文件类型、名称、大小和日期规则自动整理，并提供预览、历史记录和撤销。",
       "updated_date": "2026-12-24",
       "file": "database/records/competitors/COMP-000005.json",
       "research_ids": [
