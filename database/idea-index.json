@@ -1,6 +1,39 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-24",
-  "total": 0,
-  "records": []
+  "total": 2,
+  "records": [
+    {
+      "id": "IDEA-000001",
+      "title": "扫描 PDF 批次拆分与归档助手",
+      "category": "文档处理 / PDF 工作流",
+      "status": "研究中",
+      "summary": "批量导入多份大型扫描 PDF，并以批次方式处理；按可配置规则识别文档边界（候选方式包括空白页、条码/二维码、关键词或页数规则，技术可行性需验证）",
+      "updated_date": "2026-12-24",
+      "file": "database/records/ideas/IDEA-000001.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "competitor_ids": [
+        "COMP-000001",
+        "COMP-000002",
+        "COMP-000003"
+      ]
+    },
+    {
+      "id": "IDEA-000002",
+      "title": "Windows 文件路径兼容性检查助手",
+      "category": "文件管理 / 系统辅助",
+      "status": "待观察",
+      "summary": "扫描指定目录并列出超长文件/文件夹路径；按 Windows 文件资源管理器、Office、OneDrive/SharePoint 等目标场景提示兼容风险",
+      "updated_date": "2026-12-24",
+      "file": "database/records/ideas/IDEA-000002.json",
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "competitor_ids": [
+        "COMP-000004"
+      ]
+    }
+  ]
 }
