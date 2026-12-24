@@ -20,8 +20,10 @@ h1{font-size:25px;letter-spacing:.01em;margin:0;font-weight:700;white-space:nowr
 h2{font-size:17px;margin:0;font-weight:700}.count{font-size:12px;color:var(--muted)}
 .idea-columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
 .idea-column{min-width:0}.entry{display:flex;align-items:center;justify-content:flex-start;gap:8px;min-height:34px;padding:3px 2px;border-bottom:1px solid var(--line)}
-.entry-main{min-width:0;flex:0 1 auto;max-width:calc(100% - 104px)}
-.entry-title{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;font:inherit;font-size:13px;font-weight:500;color:var(--ink);padding:2px 0}
+.entry-main{display:flex;align-items:baseline;gap:7px;min-width:0;flex:1}
+.entry-title{flex:0 0 auto;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;font:inherit;font-size:13px;font-weight:600;color:var(--ink);padding:2px 0}
+.entry-desc{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:11px}
+.entry-sep{color:#b6b2a7;font-size:11px;flex:0 0 auto}
 .actions{display:flex;gap:5px;align-items:center;flex:0 0 auto}
 .btn{border:1px solid #dedbd1;background:transparent;color:#55584f;border-radius:5px;padding:3px 7px;font:inherit;font-size:11px;cursor:pointer;white-space:nowrap}
 .btn:hover{background:#eeece4}.btn.copy{border-color:#d8dfd5;color:#4f6c55}.btn.done{background:var(--accent-soft);border-color:#d8e2d6;color:#47664d}.btn.undo{background:#f3eee8;border-color:#e8ded2;color:#8a6244}
@@ -60,18 +62,13 @@ const urls={idea:"../database/idea-index.json",competitor:"../database/competito
 const $=id=>document.getElementById(id);
 const arr=v=>Array.isArray(v)?v:[];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const titleMap={"IDEA-000001":"扫描文档批量拆分与归档助手","IDEA-000002":"文件路径兼容性检查助手","COMP-000001":"文档批量处理与文字识别工具","COMP-000002":"扫描与文字识别工具","COMP-000003":"文档页面整理工具","COMP-000004":"文件路径长度检查工具","COMP-000005":"下载文件自动整理工具"};
-const summaryMap={
-"IDEA-000001":"批量导入多份大型扫描文档，按规则识别文档边界并拆分；支持批次命名、归档与人工复核。",
-"IDEA-000002":"扫描指定目录，找出路径过长的文件和文件夹；按常见办公软件、云盘及共享目录场景提示兼容风险。"
-};
-function nameOf(r){return (titleMap[r.id]||r.title||r.name||r.topic||"未命名记录").replace(/Windows/gi,"视窗系统").replace(/PDF/gi,"文档") }
-function descOf(r){if(summaryMap[r.id])return summaryMap[r.id];return String(r.summary||r.abstract||r.description||r.core_features||"暂无描述").replace(/PDF/gi,"文档").replace(/OCR/gi,"文字识别").replace(/Windows/gi,"视窗系统").replace(/OneDrive\/SharePoint/gi,"云盘与协作平台").replace(/OneDrive|SharePoint/gi,"云盘与协作平台")}
+function nameOf(r){return String(r.title||r.name||r.topic||"未命名记录")}
+function descOf(r){return String(r.summary||r.abstract||r.description||(Array.isArray(r.core_features)?r.core_features.join("；"):"")||"暂无功能介绍")}
 function records(k){return arr(state[k]?.records).map(r=>({...r,_kind:k}))}
 function all(){return [...records("idea"),...records("competitor"),...records("research")]}
 function kindLabel(k){return ({idea:"软件创意",competitor:"竞品资料",research:"市场研究"})[k]||"资料"}
 function matches(r,q){return !q||[nameOf(r),descOf(r),r.category,r.status,r.id].join(" ").toLowerCase().includes(q)}
-function row(r,isDone=false){const title=nameOf(r);const action=r._kind==="idea"?(isDone?'<button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制</button><button class="btn undo" data-action="undo" data-id="'+esc(r.id)+'">移回</button>':'<button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制</button><button class="btn done" data-action="done" data-id="'+esc(r.id)+'">完成</button>'):'<button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制</button>';return '<article class="entry '+(isDone?"complete":"")+'"><div class="entry-main"><span class="entry-title" title="'+esc(title)+'">'+esc(title)+'</span></div><div class="actions">'+action+'</div></article>'}
+function row(r,isDone=false){const title=nameOf(r),desc=descOf(r);const action=r._kind==="idea"?(isDone?'<button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制</button><button class="btn undo" data-action="undo" data-id="'+esc(r.id)+'">移回</button>':'<button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制</button><button class="btn done" data-action="done" data-id="'+esc(r.id)+'">完成</button>'):'<button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制</button>';return '<article class="entry '+(isDone?"complete":"")+'"><div class="entry-main"><span class="entry-title" title="'+esc(title)+'">'+esc(title)+'</span><span class="entry-sep">—</span><span class="entry-desc" title="'+esc(desc)+'">'+esc(desc)+'</span></div><div class="actions">'+action+'</div></article>'}
 function list(id,items,emptyText){$(id).innerHTML=items.length?items.map(r=>row(r,completed.has(r.id))).join(""):'<div class="empty">'+emptyText+'</div>'}
 function render(){const q=$("query").value.trim().toLowerCase();const ideas=records("idea"),todo=ideas.filter(r=>!completed.has(r.id)&&matches(r,q)),done=ideas.filter(r=>completed.has(r.id)&&matches(r,q)),competitors=records("competitor").filter(r=>matches(r,q)),research=records("research").filter(r=>matches(r,q));
 list("todoList",todo,"没有待处理的软件创意。");list("doneList",done,"还没有已完成的软件。");list("competitorList",competitors,"没有匹配的竞品资料。");list("researchList",research,"没有匹配的市场研究。");
@@ -82,7 +79,7 @@ async function load(){ $("notice").textContent="正在读取 GitHub 仓库公开
 async function importFile(input,key){const f=input.files?.[0];if(!f)return;try{const j=JSON.parse(await f.text());if(!Array.isArray(j.records))throw Error("文件中缺少记录列表");state[key]=j;render();$("notice").textContent="已导入本地"+kindLabel(key)+"索引。"}catch(e){alert("导入失败："+e.message)}}
 $("query").addEventListener("input",render);$("reload").addEventListener("click",load);
 [["ideaFile","idea"],["competitorFile","competitor"],["researchFile","research"]].forEach(([id,k])=>$(id).addEventListener("change",e=>importFile(e.target,k)));
-document.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const id=b.dataset.id;if(b.dataset.action==="done"){completed.add(id);render();return}if(b.dataset.action==="undo"){completed.delete(id);render();return}if(b.dataset.copy){const r=all().find(x=>x.id===id);if(!r)return;const value=b.dataset.copy==="title"?nameOf(r):descOf(r);try{await navigator.clipboard.writeText(value);const old=b.textContent;b.textContent="已复制";setTimeout(()=>b.textContent=old,1100)}catch{const t=document.createElement("textarea");t.value=value;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();b.textContent="已复制";setTimeout(()=>b.textContent="复制",1100)}}});
+document.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const id=b.dataset.id;if(b.dataset.action==="done"){completed.add(id);render();return}if(b.dataset.action==="undo"){completed.delete(id);render();return}if(b.dataset.copy){const r=all().find(x=>x.id===id);if(!r)return;const value=b.dataset.copy==="title"?nameOf(r)+" — "+descOf(r):descOf(r);try{await navigator.clipboard.writeText(value);const old=b.textContent;b.textContent="已复制";setTimeout(()=>b.textContent=old,1100)}catch{const t=document.createElement("textarea");t.value=value;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();b.textContent="已复制";setTimeout(()=>b.textContent="复制",1100)}}});
 render();load();
 </script>
 </body></html>
