@@ -1,80 +1,13 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-24",
-  "total": 5,
+  "total": 6,
   "records": [
-    {
-      "id": "COMP-000001",
-      "title": "PDFeX",
-      "category": "PDF处理与文档自动化",
-      "status": "已核验",
-      "summary": "本地处理扫描 PDF，支持文字与数字识别检索、页面提取重组、合并压缩及扫描表格转电子表格。",
-      "updated_date": "2026-12-24",
-      "file": "database/records/competitors/COMP-000001.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "idea_ids": [
-        "IDEA-000001"
-      ]
-    },
-    {
-      "id": "COMP-000002",
-      "title": "NAPS2 (Not Another PDF Scanner)",
-      "category": "扫描与 OCR",
-      "status": "已核验",
-      "summary": "连接扫描仪进行批量扫描，支持页面旋转裁剪排序、多语言文字识别，并生成可搜索 PDF。",
-      "updated_date": "2026-12-24",
-      "file": "database/records/competitors/COMP-000002.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "idea_ids": [
-        "IDEA-000001"
-      ]
-    },
-    {
-      "id": "COMP-000003",
-      "title": "PDF Arranger",
-      "category": "PDF页面整理",
-      "status": "已核验",
-      "summary": "通过拖放页面合并或拆分 PDF，并可旋转、裁剪和调整页面顺序。",
-      "updated_date": "2026-12-24",
-      "file": "database/records/competitors/COMP-000003.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "idea_ids": [
-        "IDEA-000001"
-      ]
-    },
-    {
-      "id": "COMP-000004",
-      "title": "Path Length Checker",
-      "category": "文件路径诊断",
-      "status": "已核验",
-      "summary": "扫描文件夹并列出完整路径长度，支持长度筛选、名称筛选及模拟更换目标根目录后的路径长度。",
-      "updated_date": "2026-12-24",
-      "file": "database/records/competitors/COMP-000004.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "idea_ids": [
-        "IDEA-000002"
-      ]
-    },
-    {
-      "id": "COMP-000005",
-      "title": "Mouzi",
-      "category": "下载目录与文件自动整理",
-      "status": "已核验",
-      "summary": "监视下载目录或指定文件夹，按文件类型、名称、大小和日期规则自动整理，并提供预览、历史记录和撤销。",
-      "updated_date": "2026-12-24",
-      "file": "database/records/competitors/COMP-000005.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "idea_ids": []
-    }
+    {"id":"COMP-000001","title":"PDFeX","category":"PDF处理与文档自动化","status":"已核验","summary":"本地处理扫描 PDF，支持文字与数字识别检索、页面提取重组、合并压缩及扫描表格转电子表格。","updated_date":"2026-12-24","file":"database/records/competitors/COMP-000001.json","research_ids":["RES-20261224-001"],"idea_ids":["IDEA-000001"]},
+    {"id":"COMP-000002","title":"NAPS2 (Not Another PDF Scanner)","category":"扫描与 OCR","status":"已核验","summary":"连接扫描仪进行批量扫描，支持页面旋转裁剪排序、多语言文字识别，并生成可搜索 PDF。","updated_date":"2026-12-24","file":"database/records/competitors/COMP-000002.json","research_ids":["RES-20261224-001"],"idea_ids":["IDEA-000001"]},
+    {"id":"COMP-000003","title":"PDF Arranger","category":"PDF页面整理","status":"已核验","summary":"通过拖放页面合并或拆分 PDF，并可旋转、裁剪和调整页面顺序。","updated_date":"2026-12-24","file":"database/records/competitors/COMP-000003.json","research_ids":["RES-20261224-001"],"idea_ids":["IDEA-000001"]},
+    {"id":"COMP-000004","title":"Path Length Checker","category":"文件路径诊断","status":"已核验","summary":"扫描文件夹并列出完整路径长度，支持长度筛选、名称筛选及模拟更换目标根目录后的路径长度。","updated_date":"2026-12-24","file":"database/records/competitors/COMP-000004.json","research_ids":["RES-20261224-001"],"idea_ids":["IDEA-000002"]},
+    {"id":"COMP-000005","title":"Mouzi","category":"下载目录与文件自动整理","status":"已核验","summary":"监视下载目录或指定文件夹，按文件类型、名称、大小和日期规则自动整理，并提供预览、历史记录和撤销。","updated_date":"2026-12-24","file":"database/records/competitors/COMP-000005.json","research_ids":["RES-20261224-001"],"idea_ids":[]},
+    {"id":"COMP-000006","title":"Rons Data Compare","category":"CSV表格数据比较与同步","status":"已核验","summary":"按键列和列映射比较两份 CSV，识别新增、删除和单元格差异，并支持预览后同步更新。","updated_date":"2026-12-24","file":"database/records/competitors/COMP-000006.json","research_ids":["RES-20261224-002"],"idea_ids":[]}
   ]
 }
