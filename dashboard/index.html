@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f7f5ef">
-<title>Windows 软件创意工作台</title>
+<title>视窗软件创意工作台</title>
 <style>
 :root{color-scheme:light;--bg:#f7f5ef;--paper:#fffefa;--ink:#292b27;--muted:#77786f;--line:#e7e3d9;--accent:#55745e;--accent-soft:#edf2eb;--warm:#a66c43;--done:#738875}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}
@@ -23,7 +23,7 @@ h2{font-size:17px;margin:0;font-weight:700}.count{font-size:12px;color:var(--mut
 .entry-desc{font-size:13px;color:#62645c;margin:0;overflow-wrap:anywhere;white-space:normal}
 .entry-meta{font-size:11px;color:#929187;margin-top:5px}
 .actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-.btn{border:1px solid #dedbd1;background:transparent;color:#55584f;border-radius:5px;padding:5px 9px;font:12px inherit;cursor:pointer;white-space:nowrap}
+.btn{border:1px solid #dedbd1;background:transparent;color:#55584f;border-radius:5px;padding:5px 9px;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
 .btn:hover{background:#eeece4}.btn.copy{border-color:#d8dfd5;color:#4f6c55}.btn.done{background:var(--accent-soft);border-color:#d8e2d6;color:#47664d}.btn.undo{background:#f3eee8;border-color:#e8ded2;color:#8a6244}
 .empty{padding:20px 2px;color:#99978e;font-size:13px;border-bottom:1px solid var(--line)}
 .complete .entry-title{color:#72786e}.complete .entry-desc{color:#929187}
@@ -37,7 +37,7 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
 </head>
 <body>
 <main class="wrap">
-<header><h1>Windows 软件创意工作台</h1><input id="query" class="search" type="search" placeholder="搜索软件名称、功能描述、类别或编号…" aria-label="搜索软件与研究资料"></header>
+<header><h1>视窗软件创意工作台</h1><input id="query" class="search" type="search" placeholder="搜索软件名称、功能描述、类别或编号…" aria-label="搜索软件与研究资料"></header>
 <div class="summary"><span>软件创意、竞品资料与市场研究目录</span><strong id="total">正在读取仓库数据…</strong></div>
 <section class="section" id="todoSection"><div class="section-head"><h2>待处理软件</h2><span class="count" id="todoCount">0 项</span></div><div id="todoList"></div></section>
 <section class="section" id="doneSection"><div class="section-head"><h2>已完成软件</h2><span class="count" id="doneCount">0 项</span></div><div id="doneList"></div></section>
@@ -65,7 +65,7 @@ const summaryMap={
 "IDEA-000001":"批量导入多份大型扫描文档，按规则识别文档边界并拆分；支持批次命名、归档与人工复核。",
 "IDEA-000002":"扫描指定目录，找出路径过长的文件和文件夹；按常见办公软件、云盘及共享目录场景提示兼容风险。"
 };
-function nameOf(r){return titleMap[r.id]||r.title||r.name||r.topic||"未命名记录"}
+function nameOf(r){return (titleMap[r.id]||r.title||r.name||r.topic||"未命名记录").replace(/Windows/gi,"视窗系统").replace(/PDF/gi,"文档") }
 function descOf(r){if(summaryMap[r.id])return summaryMap[r.id];return String(r.summary||r.abstract||r.description||r.core_features||"暂无描述").replace(/PDF/gi,"文档").replace(/OCR/gi,"文字识别").replace(/Windows/gi,"视窗系统").replace(/OneDrive\/SharePoint/gi,"云盘与协作平台").replace(/OneDrive|SharePoint/gi,"云盘与协作平台")}
 function records(k){return arr(state[k]?.records).map(r=>({...r,_kind:k}))}
 function all(){return [...records("idea"),...records("competitor"),...records("research")]}
@@ -73,7 +73,7 @@ function kindLabel(k){return ({idea:"软件创意",competitor:"竞品资料",res
 function matches(r,q){return !q||[nameOf(r),descOf(r),r.category,r.status,r.id].join(" ").toLowerCase().includes(q)}
 function row(r,isDone=false){const title=nameOf(r),desc=descOf(r),date=r.updated_date||r.checked_date||r.research_date||r.created_date||"";
 const action=r._kind==="idea"?(isDone?'<button class="btn undo" data-action="undo" data-id="'+esc(r.id)+'">移回待处理</button>':'<button class="btn done" data-action="done" data-id="'+esc(r.id)+'">标记完成</button>'):"";
-return '<article class="entry '+(isDone?"complete":"")+'"><div class="entry-main"><h3 class="entry-title">'+esc(title)+'</h3><p class="entry-desc">'+esc(desc)+'</p><div class="entry-meta">'+esc(r.id||"")+' · '+esc(kindLabel(r._kind))+(r.category?" · "+esc(r.category.replace(/PDF/gi,"文档").replace(/Windows/gi,"视窗系统")):"")+(date?" · "+esc(date):"")+'</div></div><div class="actions"><button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制标题</button><button class="btn copy" data-copy="desc" data-id="'+esc(r.id)+'">复制描述</button>'+action+'</div></article>'}
+return '<article class="entry '+(isDone?"complete":"")+'"><div class="entry-main"><h3 class="entry-title">'+esc(title)+'</h3><p class="entry-desc">'+esc(desc)+'</p><div class="entry-meta">'+esc(r.id||"")+' · '+esc(kindLabel(r._kind))+(r.category?" · "+esc(r.category.replace(/PDF/gi,"文档").replace(/OCR/gi,"文字识别").replace(/Windows/gi,"视窗系统")):"")+(date?" · "+esc(date):"")+'</div></div><div class="actions"><button class="btn copy" data-copy="title" data-id="'+esc(r.id)+'">复制标题</button><button class="btn copy" data-copy="desc" data-id="'+esc(r.id)+'">复制描述</button>'+action+'</div></article>'}
 function list(id,items,emptyText){$(id).innerHTML=items.length?items.map(r=>row(r,completed.has(r.id))).join(""):'<div class="empty">'+emptyText+'</div>'}
 function render(){const q=$("query").value.trim().toLowerCase();const ideas=records("idea"),todo=ideas.filter(r=>!completed.has(r.id)&&matches(r,q)),done=ideas.filter(r=>completed.has(r.id)&&matches(r,q)),competitors=records("competitor").filter(r=>matches(r,q)),research=records("research").filter(r=>matches(r,q));
 list("todoList",todo,"没有待处理的软件创意。");list("doneList",done,"还没有已完成的软件。");list("competitorList",competitors,"没有匹配的竞品资料。");list("researchList",research,"没有匹配的市场研究。");
