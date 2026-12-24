@@ -21,20 +21,20 @@
 </style>
 </head>
 <body><main class="wrap">
-<header class="top"><div class="brand"><div class="mark">W</div><div><div class="eyebrow">Public · Local · Read only</div><div class="title">Windows Software Lab</div><div class="sub">Windows 软件市场研究与创意筛选中心</div></div></div><div class="privacy">🌐 公开仓库 · 本地只读</div></header>
-<section class="hero"><div><h1>市场机会总览</h1><p>导入创意、竞品和研究索引，查看积累的市场机会。支持关键词搜索、类别与状态筛选；页面不会上传、保存或修改任何仓库数据。</p></div><button class="btn secondary" id="clear">清除当前页面数据</button></section>
+<header class="top"><div class="brand"><div class="mark">W</div><div><div class="eyebrow">Public · Local · Read only</div><div class="title">Windows Software Lab</div><div class="sub">Windows 软件市场研究与创意筛选中心</div></div></div><div class="privacy">🌐 GitHub Pages · 公开只读</div></header>
+<section class="hero"><div><h1>市场机会总览</h1><p>自动读取 GitHub 公开仓库中的创意、竞品和研究索引。支持关键词搜索、类别与状态筛选；页面只读取数据，不会上传、保存或修改仓库内容。</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="reload">重新加载仓库数据</button><button class="btn secondary" id="clear">清除当前页面数据</button></div></section>
 <section class="grid">
 <div class="card"><div class="label">软件创意</div><div class="metric" id="ideaCount">—</div><div class="sub">创意索引</div></div>
 <div class="card"><div class="label">竞品资料</div><div class="metric" id="competitorCount">—</div><div class="sub">竞品索引</div></div>
 <div class="card"><div class="label">市场研究</div><div class="metric" id="researchCount">—</div><div class="sub">研究索引</div></div>
 <div class="card"><div class="label">当前筛选结果</div><div class="metric" id="visibleCount">0</div><div class="sub" id="updated">等待导入数据</div></div>
 </section>
-<section class="section"><div class="section-head"><h2>导入数据库索引</h2><span class="sub">从本地仓库选择 JSON 文件</span></div><div class="panel imports">
+<section class="section"><div class="section-head"><h2>手动导入（备用）</h2><span class="sub">自动读取失败或离线使用时，可选择本地 JSON</span></div><div class="panel imports">
 <div class="import"><label for="ideaFile">软件创意索引</label><input id="ideaFile" type="file" accept=".json,application/json"></div>
 <div class="import"><label for="competitorFile">竞品索引</label><input id="competitorFile" type="file" accept=".json,application/json"></div>
 <div class="import"><label for="researchFile">市场研究索引</label><input id="researchFile" type="file" accept=".json,application/json"></div>
-</div><div class="notice" id="notice">尚未导入数据。请分别选择对应索引；可只导入需要查看的数据。</div></section>
-<section class="section"><div class="section-head"><h2>数据检索</h2><span class="sub">只筛选已导入的索引记录</span></div><div class="panel">
+</div><div class="notice" id="notice">正在从公开仓库读取数据库索引…</div></section>
+<section class="section"><div class="section-head"><h2>数据检索</h2><span class="sub">筛选仓库自动读取或手动导入的记录</span></div><div class="panel">
 <div class="controls">
 <input id="query" type="search" placeholder="搜索名称、核心功能、摘要、关键词…">
 <select id="kind"><option value="all">全部类型</option><option value="idea">软件创意</option><option value="competitor">竞品</option><option value="research">市场研究</option></select>
@@ -45,11 +45,12 @@
 <div class="results-head"><strong>检索结果</strong><span class="sub" id="resultSummary">0 条记录</span></div>
 <div class="results" id="results"><div class="empty">导入索引后显示记录</div></div>
 </div></section>
-<footer class="foot">Windows Software Lab · 本地静态工作台 · 无网络请求 · 不修改源文件 · 不管理软件研发流程</footer>
+<footer class="foot">Windows Software Lab · GitHub Pages 只读工作台 · 仅请求仓库公开 JSON · 不写回数据</footer>
 </main>
 <script>
 "use strict";
 const state={idea:null,competitor:null,research:null};
+const DATA_URLS={idea:"../database/idea-index.json",competitor:"../database/competitor-index.json",research:"../database/research-index.json"};
 const $=id=>document.getElementById(id);
 const arr=x=>Array.isArray(x)?x:[];
 const text=x=>x==null?"":Array.isArray(x)?x.map(text).join("、"):typeof x==="object"?JSON.stringify(x):String(x);
@@ -93,6 +94,27 @@ return '<article class="item"><div class="item-top"><div><h3>'+esc(title)+'</h3>
 }).join(""):'<div class="empty">'+(allRecords().length?"没有符合筛选条件的记录":"尚未导入记录")+'</div>';
 $("notice").textContent="已载入 "+(state.idea?"创意":"")+" "+(state.competitor?"竞品":"")+" "+(state.research?"研究":"")+" 索引。共 "+allRecords().length+" 条记录；仅在当前页面临时读取。";
 }
+async function loadRepositoryData(){
+  $("notice").textContent="正在读取 GitHub 仓库数据库…";
+  const keys=["idea","competitor","research"];
+  try{
+    const loaded=await Promise.all(keys.map(async key=>{
+      const response=await fetch(DATA_URLS[key],{cache:"no-store"});
+      if(!response.ok)throw new Error(key+" 索引读取失败（HTTP "+response.status+"）");
+      const data=await response.json();
+      if(!data||typeof data!=="object"||!Array.isArray(data.records))throw new Error(key+" 索引格式不正确");
+      if(data.total!==undefined&&data.total!==data.records.length)throw new Error(key+" 索引 total 与 records 数量不一致");
+      return data;
+    }));
+    keys.forEach((key,i)=>state[key]=loaded[i]);
+    render();
+    $("notice").textContent="已自动读取 GitHub 仓库数据：创意 "+loaded[0].records.length+" 条、竞品 "+loaded[1].records.length+" 条、研究 "+loaded[2].records.length+" 条。页面只读，不会修改仓库。";
+  }catch(e){
+    $("notice").textContent="自动读取失败："+e.message+"。你可以使用上方手动导入功能选择本地 JSON 文件；如果刚提交了更新，也可点击“重新加载仓库数据”。";
+    renderStats();
+    $("results").innerHTML='<div class="empty">暂时无法读取仓库数据。请检查网络，或使用手动导入。</div>';
+  }
+}
 async function loadFile(input,key){
 const file=input.files&&input.files[0];if(!file)return;
 try{const data=JSON.parse(await file.text());if(!data||typeof data!=="object"||!Array.isArray(data.records))throw new Error("文件必须包含 records 数组");
@@ -105,7 +127,9 @@ $("competitorFile").addEventListener("change",e=>loadFile(e.target,"competitor")
 $("researchFile").addEventListener("change",e=>loadFile(e.target,"research"));
 ["query","kind","category","status"].forEach(id=>$(id).addEventListener(id==="query"?"input":"change",render));
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");$("kind").value=b.dataset.kind;render();}));
+$("reload").addEventListener("click",loadRepositoryData);
 $("clear").addEventListener("click",()=>{state.idea=state.competitor=state.research=null;["ideaFile","competitorFile","researchFile"].forEach(id=>$(id).value="");$("query").value="";$("kind").value=$("category").value=$("status").value="all";render();$("notice").textContent="已清除当前页面数据。"});
 render();
+loadRepositoryData();
 </script>
 </body></html>
