@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "repository": "qwqd025/windows-software-lab",
   "visibility": "public",
   "purpose": "Windows 软件市场研究与创意筛选中心",
@@ -29,6 +29,12 @@
     "entry": "index.html",
     "path": "dashboard/index.html",
     "mode": "github_pages_read_only",
+    "theme": "暖白色",
+    "layout": "纯列表目录，不使用卡片",
+    "header": ["工作台名称", "搜索框"],
+    "copy_actions": ["复制标题", "复制描述"],
+    "completion": "当前页面临时标记，移入已完成列表，不写回仓库",
+    "content_language": "简体中文",
     "data_sources": [
       "database/idea-index.json",
       "database/competitor-index.json",
