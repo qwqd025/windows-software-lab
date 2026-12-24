@@ -1,0 +1,30 @@
+{
+  "id": "COMP-000003",
+  "name": "PDF Arranger",
+  "vendor": "开源社区项目",
+  "category": "PDF页面整理",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "official_url": "https://github.com/pdfarranger/pdfarranger",
+  "store_url": "",
+  "core_features": [
+    "合并 PDF",
+    "拆分 PDF",
+    "页面旋转与裁剪",
+    "拖放式页面重新排序"
+  ],
+  "pricing_evidence": [
+    "开源免费项目；本轮未发现官方商业定价。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-24",
+  "source_urls": [
+    "https://github.com/pdfarranger/pdfarranger"
+  ],
+  "related_ideas": [
+    "IDEA-000001"
+  ],
+  "notes": "IDEA-000001 的免费替代方案，功能聚焦页面级整理。其界面和批处理体验可作为后续用户测试对照。"
+}
