@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Windows Software Lab · 个人研发工作台</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--line:#263450;--text:#edf3ff;--muted:#9aabc6;--blue:#7da7ff;--green:#64d6ad;--amber:#f4c56a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#182b50 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:34px 22px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:13px}.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#78a6ff,#6ad8b2);display:grid;place-items:center;color:#071323;font-weight:900;font-size:20px}.eyebrow{font-size:12px;color:var(--green);letter-spacing:.13em;text-transform:uppercase}.title{font-size:27px;font-weight:750;letter-spacing:-.03em}.sub{color:var(--muted);font-size:13px}.privacy{border:1px solid #28634f;color:#91e8c5;background:#102b27;border-radius:99px;padding:7px 12px;font-size:12px}
+.hero{margin:30px 0 22px;padding:25px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(120deg,#172746,#121a2d 65%);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.hero h1{font-size:22px;margin:0 0 5px}.hero p{margin:0;color:var(--muted);max-width:680px}.btn{border:1px solid #45618e;border-radius:10px;background:#243b61;color:white;padding:10px 14px;cursor:pointer;font:inherit}.btn:hover{background:#2e4d7b}.btn.secondary{background:#17243b;border-color:var(--line);color:#c7d5ed}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:rgba(18,26,45,.92);border:1px solid var(--line);border-radius:16px;padding:18px}.metric{font-size:29px;font-weight:750;letter-spacing:-.04em;margin:8px 0 2px}.label{color:var(--muted);font-size:13px}.section{margin-top:25px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.section h2{font-size:17px;margin:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #202d45}.row:last-child{border:0}.muted{color:var(--muted)}.status{display:inline-block;border-radius:99px;padding:3px 9px;background:#1d2c46;color:#bdd0f2;font-size:12px}.notice{color:var(--amber);background:#302719;border:1px solid #5c4827;border-radius:12px;padding:12px 14px;font-size:13px;margin-top:14px}
+.imports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.import{border:1px dashed #405477;border-radius:12px;padding:14px}.import label{display:block;font-weight:650;margin-bottom:6px}.import input{width:100%;font-size:12px;color:var(--muted)}.empty{padding:22px;text-align:center;color:var(--muted)}footer{margin-top:28px;color:#7385a4;font-size:12px;text-align:center}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.imports{grid-template-columns:1fr 1fr}}@media(max-width:520px){.wrap{padding:22px 14px}.grid{grid-template-columns:1fr 1fr}.title{font-size:22px}.imports{grid-template-columns:1fr}.hero{padding:19px}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="mark">W</div><div><div class="eyebrow">Private workspace · Local only</div><div class="title">Windows Software Lab</div><div class="sub">个人软件研发中心 · 数据仅在当前浏览器本地读取</div></div></div><div class="privacy">🔒 私有仓库 · 不公开部署</div></header>
+<section class="hero"><div><h1>研发数据总览</h1><p>导入私有仓库中的 JSON 索引，即可查看软件资产、创意储备和竞品研究。此页面不会上传、保存或修改你的数据。</p></div><button class="btn secondary" id="clear">清除当前页面数据</button></section>
+<section class="grid">
+<div class="card"><div class="label">软件总数</div><div class="metric" id="softwareCount">—</div><div class="sub" id="softwareHint">等待导入软件索引</div></div>
+<div class="card"><div class="label">创意总数</div><div class="metric" id="ideaCount">—</div><div class="sub">创意数据库</div></div>
+<div class="card"><div class="label">竞品总数</div><div class="metric" id="competitorCount">—</div><div class="sub">竞品数据库</div></div>
+<div class="card"><div class="label">数据更新时间</div><div class="metric" style="font-size:18px" id="updated">—</div><div class="sub">以导入的索引为准</div></div></section>
+<section class="section"><div class="section-head"><h2>导入数据库索引</h2><span class="sub">选择对应 JSON 文件</span></div><div class="panel imports">
+<div class="import"><label for="softwareFile">软件索引</label><input id="softwareFile" type="file" accept=".json,application/json"></div>
+<div class="import"><label for="ideaFile">创意索引</label><input id="ideaFile" type="file" accept=".json,application/json"></div>
+<div class="import"><label for="competitorFile">竞品索引</label><input id="competitorFile" type="file" accept=".json,application/json"></div></div>
+<div class="notice" id="inventoryNotice">初始化状态：历史软件清单尚未导入。用户此前说明已有约 60 至 70 款通过审核的软件；当前空索引不代表没有既有软件。</div></section>
+<section class="section"><div class="section-head"><h2>软件状态分布</h2><span class="sub">根据已导入的软件索引统计</span></div><div class="panel" id="statusList"><div class="empty">导入软件索引后显示统计</div></div></section>
+<section class="section"><div class="section-head"><h2>最近导入的数据</h2><span class="sub">当前页面临时展示</span></div><div class="panel" id="recent"><div class="empty">尚未导入数据</div></div></section>
+<footer>Windows Software Lab · 本地静态工作台 · 不使用网络请求 · 不会修改源文件</footer></div>
+<script>
+const state={software:null,ideas:null,competitors:null};const $=id=>document.getElementById(id);const records=data=>Array.isArray(data?.records)?data.records:[];
+function metric(id,v){$(id).textContent=Number.isFinite(v)?String(v):"—"}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){const s=state.software,i=state.ideas,c=state.competitors;metric("softwareCount",s?(s.total??records(s).length):NaN);metric("ideaCount",i?(i.total??records(i).length):NaN);metric("competitorCount",c?(c.total??records(c).length):NaN);$("updated").textContent=[s?.last_updated,i?.last_updated,c?.last_updated].filter(Boolean).sort().at(-1)||"—";$("softwareHint").textContent=s?.inventory_status||(s?"索引已载入":"等待导入软件索引");if(s?.inventory_status)$("inventoryNotice").textContent=s.inventory_status;
+const counts={};records(s).forEach(x=>{const k=x.status||"未标注";counts[k]=(counts[k]||0)+1});$("statusList").innerHTML=Object.keys(counts).length?Object.entries(counts).map(([k,v])=>'<div class="row"><span>'+esc(k)+'</span><strong>'+v+'</strong></div>').join(""):'<div class="empty">暂无软件记录或尚未导入</div>';
+const latest=[...records(s).map(x=>({...x,_type:"软件"})),...records(i).map(x=>({...x,_type:"创意"}))].slice(-8).reverse();$("recent").innerHTML=latest.length?latest.map(x=>'<div class="row"><span><strong>'+esc(x.name||x.title||x.id||"未命名")+'</strong><div class="sub">'+esc(x._type)+' · '+esc(x.id||"无编号")+'</div></span><span class="status">'+esc(x.status||"未标注")+'</span></div>').join(""):'<div class="empty">尚未导入记录</div>'}
+async function load(input,key){const f=input.files?.[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!data||typeof data!=="object"||!Array.isArray(data.records))throw Error("缺少 records 数组");state[key]=data;render()}catch(e){alert("导入失败："+e.message);input.value=""}}
+$("softwareFile").addEventListener("change",e=>load(e.target,"software"));$("ideaFile").addEventListener("change",e=>load(e.target,"ideas"));$("competitorFile").addEventListener("change",e=>load(e.target,"competitors"));
+$("clear").addEventListener("click",()=>{state.software=state.ideas=state.competitors=null;["softwareFile","ideaFile","competitorFile"].forEach(id=>$(id).value="");render();$("inventoryNotice").textContent="已清除当前页面数据。历史软件清单尚未导入。"});render();
+</script></body></html>
