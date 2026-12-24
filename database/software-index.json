@@ -1,7 +1,9 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.0-legacy",
+  "status": "deprecated_not_active",
+  "purpose": "保留的早期软件索引兼容文件，不属于当前核心数据库",
+  "note": "当前系统只维护创意、竞品和研究索引。此文件不导入工作台，不导入或管理历史软件清单；如未来需要启用，必须先由用户明确确认。",
   "last_updated": "2026-12-24",
   "total": 0,
-  "records": [],
-  "inventory_status": "历史软件清单尚未导入；不得据此判断用户没有既有软件"
+  "records": []
 }
