@@ -5,35 +5,25 @@
   "records": [
     {
       "id": "IDEA-000001",
-      "title": "扫描件 PDF 自动拆分与批量归档工具",
+      "title": "PDF拆分",
       "category": "文档处理 / PDF 工作流",
       "status": "研究中",
       "summary": "将连续扫描的多份纸质文件按空白页、条码、关键词或指定页数拆成独立 PDF，并按命名规则整理；自动识别方式仍需真实样本验证。",
       "updated_date": "2026-12-24",
       "file": "database/records/ideas/IDEA-000001.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "competitor_ids": [
-        "COMP-000001",
-        "COMP-000002",
-        "COMP-000003"
-      ]
+      "research_ids": ["RES-20261224-001"],
+      "competitor_ids": ["COMP-000001", "COMP-000002", "COMP-000003"]
     },
     {
       "id": "IDEA-000002",
-      "title": "Windows 超长文件路径扫描与迁移预检工具",
+      "title": "长路径检测",
       "category": "文件管理 / 系统辅助",
       "status": "待观察",
       "summary": "扫描文件夹，找出可能因路径过长而无法复制、打开或同步的文件，并按目标位置预估迁移风险；不同软件和云盘的限制需分别判断。",
       "updated_date": "2026-12-24",
       "file": "database/records/ideas/IDEA-000002.json",
-      "research_ids": [
-        "RES-20261224-001"
-      ],
-      "competitor_ids": [
-        "COMP-000004"
-      ]
+      "research_ids": ["RES-20261224-001"],
+      "competitor_ids": ["COMP-000004"]
     }
   ]
 }
