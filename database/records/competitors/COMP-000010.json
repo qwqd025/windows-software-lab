@@ -1,0 +1,29 @@
+{
+  "id": "COMP-000010",
+  "name": "Folvane",
+  "vendor": "Minh Systems",
+  "category": "文件夹比较与同步",
+  "platforms": [
+    "Windows 10",
+    "Windows 11"
+  ],
+  "official_url": "https://minh.systems/Folvane/",
+  "store_url": "",
+  "core_features": [
+    "比较两个文件夹并识别缺失、更新或内容不同的文件",
+    "同步前预览操作并允许取消单项",
+    "覆盖或删除前备份并提供撤销和历史",
+    "按内容识别重复文件",
+    "导出 PDF、HTML、CSV 报告并支持命令行"
+  ],
+  "pricing_evidence": [
+    "官网核查时显示一次性购买价格 €9.99；应以购买页面实时价格为准。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-25",
+  "source_urls": [
+    "https://minh.systems/Folvane/"
+  ],
+  "related_ideas": [],
+  "notes": "新发现的低价商业竞品。功能覆盖较完整，表明目录比较/同步领域已有轻量商业供给；页面功能为厂商自述，未独立验证销量或性能。"
+}
