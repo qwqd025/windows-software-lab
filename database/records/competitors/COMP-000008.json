@@ -1,0 +1,34 @@
+{
+  "id": "COMP-000008",
+  "name": "F3（Fight Flash Fraud）",
+  "vendor": "开源社区项目",
+  "category": "USB/闪存容量与性能验证",
+  "platforms": [
+    "Windows（Cygwin 文件级工具）",
+    "Linux",
+    "macOS",
+    "FreeBSD"
+  ],
+  "official_url": "https://github.com/AltraMayor/f3",
+  "store_url": "",
+  "core_features": [
+    "f3write 写入测试数据",
+    "f3read 读回并校验数据",
+    "f3probe 快速探测真实容量（Linux，破坏性）",
+    "f3fix 根据真实容量创建适配分区（Linux）"
+  ],
+  "pricing_evidence": [
+    "GPL-3.0 开源项目；未发现官方商业定价。"
+  ],
+  "user_feedback_evidence": [
+    "项目作者文档说明该项目源于真实闪存卡容量问题；属于作者项目历史说明，不作为独立用户满意度证据。"
+  ],
+  "checked_date": "2026-12-25",
+  "source_urls": [
+    "https://github.com/AltraMayor/f3",
+    "https://fight-flash-fraud.readthedocs.io/en/stable/introduction.html",
+    "https://fight-flash-fraud.readthedocs.io/en/latest/contribute.html"
+  ],
+  "related_ideas": [],
+  "notes": "GPL-3.0。Windows 可通过 Cygwin 使用 f3write/f3read；快速 f3probe 和修复工具依赖 Linux。f3probe 会破坏已有数据，不能作为默认无损操作。闭源商业复用前必须审查 GPL 义务。"
+}
