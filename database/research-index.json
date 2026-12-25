@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-25",
-  "total": 4,
+  "total": 5,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -62,6 +62,22 @@
       "competitor_ids": [
         "COMP-000009",
         "COMP-000010"
+      ]
+    },
+    {
+      "id": "RES-20261225-003",
+      "title": "Windows 小企业回款核对与维修工单等多方向创意发现",
+      "category": "小企业办公与业务流程",
+      "status": "已完成",
+      "summary": "扫描应收账款核对、客户邮件跟进、维修工单三个方向，形成三个候选并新增 IDEA-000003 回款核对（新发现）；尚未推荐立项。",
+      "updated_date": "2026-12-25",
+      "file": "research/daily/RES-20261225-003.md",
+      "idea_ids": [
+        "IDEA-000003"
+      ],
+      "competitor_ids": [
+        "COMP-000011",
+        "COMP-000012"
       ]
     }
   ]
