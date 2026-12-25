@@ -1,0 +1,31 @@
+{
+  "id": "COMP-000011",
+  "name": "InvoiceReconcile",
+  "vendor": "InvoiceReconcile",
+  "category": "应收账款 / 银行流水与发票核对",
+  "platforms": [
+    "Web"
+  ],
+  "official_url": "https://invoicereconcile.com/",
+  "store_url": "",
+  "core_features": [
+    "导入发票与银行流水 CSV/XLSX 文件",
+    "按规则提出付款与发票匹配建议并展示匹配依据",
+    "处理合并付款、部分付款、手续费和未匹配项目",
+    "将不确定项目列入人工复核",
+    "提供免费额度；无需实时连接银行或会计系统"
+  ],
+  "pricing_evidence": [
+    "官网核查时显示每月可免费核对 20 笔付款；未发现需登录购买的具体价格，不推断付费转化。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-25",
+  "source_urls": [
+    "https://invoicereconcile.com/",
+    "https://invoicereconcile.com/solutions/small-business"
+  ],
+  "related_ideas": [
+    "IDEA-000003"
+  ],
+  "notes": "直接竞品。官方页面描述文件导入、匹配建议、合并/部分付款和差异复核；其具体数据处理架构及本地/云端边界需进一步核实，不能仅凭无需银行连接推断文件完全本地处理。"
+}
