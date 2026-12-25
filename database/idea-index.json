@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-24",
-  "total": 2,
+  "last_updated": "2026-12-25",
+  "total": 3,
   "records": [
     {
       "id": "IDEA-000001",
@@ -11,8 +11,14 @@
       "summary": "将连续扫描的多份纸质文件按空白页、条码、关键词或指定页数拆成独立 PDF，并按命名规则整理；自动识别方式仍需真实样本验证。",
       "updated_date": "2026-12-24",
       "file": "database/records/ideas/IDEA-000001.json",
-      "research_ids": ["RES-20261224-001"],
-      "competitor_ids": ["COMP-000001", "COMP-000002", "COMP-000003"]
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "competitor_ids": [
+        "COMP-000001",
+        "COMP-000002",
+        "COMP-000003"
+      ]
     },
     {
       "id": "IDEA-000002",
@@ -22,8 +28,28 @@
       "summary": "扫描文件夹，找出可能因路径过长而无法复制、打开或同步的文件，并按目标位置预估迁移风险；不同软件和云盘的限制需分别判断。",
       "updated_date": "2026-12-24",
       "file": "database/records/ideas/IDEA-000002.json",
-      "research_ids": ["RES-20261224-001"],
-      "competitor_ids": ["COMP-000004"]
+      "research_ids": [
+        "RES-20261224-001"
+      ],
+      "competitor_ids": [
+        "COMP-000004"
+      ]
+    },
+    {
+      "id": "IDEA-000003",
+      "title": "回款核对",
+      "category": "财务办公 / 应收账款核对",
+      "status": "新发现",
+      "summary": "导入银行流水与未结发票表，按发票号、客户、金额和付款关系提出匹配建议，人工复核部分付款、合并付款及差异后导出核对结果。",
+      "updated_date": "2026-12-25",
+      "file": "database/records/ideas/IDEA-000003.json",
+      "research_ids": [
+        "RES-20261225-003"
+      ],
+      "competitor_ids": [
+        "COMP-000011",
+        "COMP-000012"
+      ]
     }
   ]
 }
