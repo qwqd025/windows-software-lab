@@ -1,12 +1,20 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "repository": "qwqd025/windows-software-lab",
   "visibility": "public",
   "purpose": "Windows 软件市场研究与创意筛选中心",
   "language": "zh-CN",
   "source_of_truth": true,
   "research_modes": ["日常发现", "批量专项研究"],
-  "idea_screening": "平衡筛选",
+  "idea_screening": "先创造候选，再分级验证的平衡筛选",
+  "idea_output_policy": {
+    "daily_minimum_concepts": 3,
+    "daily_minimum_new_idea_records": 1,
+    "early_stage_statuses": ["新发现", "研究中"],
+    "unverified_ideas_allowed": true,
+    "zero_idea_successful_completion": false,
+    "rule_file": "rules/创意产出与升级规则.md"
+  },
   "scope": {
     "platform": "Windows",
     "categories": "不限制软件类别",
@@ -56,5 +64,5 @@
   },
   "idea_statuses": ["新发现", "研究中", "值得推荐", "待观察", "已淘汰"],
   "created_date": "2026-12-24",
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-25"
 }
