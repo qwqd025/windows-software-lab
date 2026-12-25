@@ -1,0 +1,32 @@
+{
+  "id": "COMP-000009",
+  "name": "FreeFileSync",
+  "vendor": "FreeFileSync Project",
+  "category": "文件夹比较与同步",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "official_url": "https://freefilesync.app/",
+  "store_url": "",
+  "core_features": [
+    "比较两个目录中的文件差异",
+    "预览同步操作后再执行",
+    "支持镜像、更新等同步模式",
+    "支持外置磁盘和网络共享位置"
+  ],
+  "pricing_evidence": [
+    "官方页面提供免费下载；本轮未对捐赠版/商业授权作价格判断。"
+  ],
+  "user_feedback_evidence": [
+    "Reddit 用户在 2025-10-08 的讨论中将其作为目录同步方案之一；属于单条用户讨论，不代表整体评价。"
+  ],
+  "checked_date": "2026-12-25",
+  "source_urls": [
+    "https://freefilesync.app/",
+    "https://www.reddit.com/r/software/comments/1o1ba74"
+  ],
+  "related_ideas": [],
+  "notes": "成熟的目录比较与同步替代方案。同步前可预览差异；使用时应仔细核对同步方向和删除动作。"
+}
