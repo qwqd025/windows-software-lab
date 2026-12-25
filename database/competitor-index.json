@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-25",
-  "total": 10,
+  "total": 12,
   "records": [
     {
       "id": "COMP-000001",
@@ -140,6 +140,36 @@
         "RES-20261225-002"
       ],
       "idea_ids": []
+    },
+    {
+      "id": "COMP-000011",
+      "title": "InvoiceReconcile",
+      "category": "应收账款 / 银行流水与发票核对",
+      "status": "已核验",
+      "summary": "导入发票与银行流水 CSV/XLSX，提出付款匹配建议，处理合并付款、部分付款、手续费和未匹配项目。",
+      "updated_date": "2026-12-25",
+      "file": "database/records/competitors/COMP-000011.json",
+      "research_ids": [
+        "RES-20261225-003"
+      ],
+      "idea_ids": [
+        "IDEA-000003"
+      ]
+    },
+    {
+      "id": "COMP-000012",
+      "title": "SettlePair",
+      "category": "应收账款 / 银行流水与发票核对",
+      "status": "已核验",
+      "summary": "导入发票清单和银行流水 CSV，展示匹配证据并处理部分付款、批量到账和未匹配项目。",
+      "updated_date": "2026-12-25",
+      "file": "database/records/competitors/COMP-000012.json",
+      "research_ids": [
+        "RES-20261225-003"
+      ],
+      "idea_ids": [
+        "IDEA-000003"
+      ]
     }
   ]
 }
