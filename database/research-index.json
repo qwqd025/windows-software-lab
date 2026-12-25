@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-25",
-  "total": 3,
+  "total": 4,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -48,6 +48,20 @@
       "competitor_ids": [
         "COMP-000007",
         "COMP-000008"
+      ]
+    },
+    {
+      "id": "RES-20261225-002",
+      "title": "Windows 文件夹比较与同步需求研究",
+      "category": "文件管理与备份",
+      "status": "已完成",
+      "summary": "调查备份、外置盘与目录同步需求；FreeFileSync、Folvane、Diffoniq 已覆盖主要工作流，需求存在但差异化不足，本轮不新增创意。",
+      "updated_date": "2026-12-25",
+      "file": "research/daily/RES-20261225-002.md",
+      "idea_ids": [],
+      "competitor_ids": [
+        "COMP-000009",
+        "COMP-000010"
       ]
     }
   ]
