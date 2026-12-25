@@ -1,0 +1,30 @@
+{
+  "id": "COMP-000012",
+  "name": "SettlePair",
+  "vendor": "SettlePair",
+  "category": "应收账款 / 银行流水与发票核对",
+  "platforms": [
+    "Web"
+  ],
+  "official_url": "https://settlepair.com/",
+  "store_url": "",
+  "core_features": [
+    "导入发票清单和银行流水 CSV",
+    "自动建议付款与发票匹配并展示证据",
+    "处理部分付款、批量合并到账及未匹配项目",
+    "人工审批后导出核对结果",
+    "测试样例可免账户体验；官网标示 Beta 免费"
+  ],
+  "pricing_evidence": [
+    "官网核查时标示 Beta 期间免费；实际长期价格未知。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-25",
+  "source_urls": [
+    "https://settlepair.com/"
+  ],
+  "related_ideas": [
+    "IDEA-000003"
+  ],
+  "notes": "直接竞品。官网明确描述两份 CSV 导入、匹配建议、证据展示、部分付款和批量到账；宣称文件在浏览器解析且不上传，但账户注册要求需单独核实。"
+}
