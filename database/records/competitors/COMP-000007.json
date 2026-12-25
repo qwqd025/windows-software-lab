@@ -1,0 +1,31 @@
+{
+  "id": "COMP-000007",
+  "name": "ValiDrive",
+  "vendor": "Gibson Research Corporation",
+  "category": "USB/闪存容量抽样验证",
+  "platforms": [
+    "Windows"
+  ],
+  "official_url": "https://www.grc.com/validrive/",
+  "store_url": "",
+  "core_features": [
+    "对存储设备分散区域进行抽样验证",
+    "读取原数据、写入随机测试数据并回读核验",
+    "检测后恢复被抽样区域的原始数据",
+    "生成已验证区域与未验证/错误区域报告"
+  ],
+  "pricing_evidence": [
+    "官方页面本轮未核实收费信息，不作价格判断。"
+  ],
+  "user_feedback_evidence": [
+    "本轮发现多个用户讨论使用容量检测工具识别虚报容量；不代表对 ValiDrive 的独立评价。"
+  ],
+  "checked_date": "2026-12-25",
+  "source_urls": [
+    "https://www.grc.com/validrive/",
+    "https://www.grc.com/validrive/ui-details.htm",
+    "https://www.grc.com/validrive/the-report.htm"
+  ],
+  "related_ideas": [],
+  "notes": "快速抽样检测方案，不等同于全容量写入/读取校验。测试时会对多个区域写入随机数据并恢复原内容，需关注设备缓存和读写异常。"
+}
