@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "last_updated": "2026-12-25",
-  "total": 8,
+  "total": 10,
   "records": [
     {
       "id": "COMP-000001",
@@ -112,6 +112,32 @@
       "file": "database/records/competitors/COMP-000008.json",
       "research_ids": [
         "RES-20261225-001"
+      ],
+      "idea_ids": []
+    },
+    {
+      "id": "COMP-000009",
+      "title": "FreeFileSync",
+      "category": "文件夹比较与同步",
+      "status": "已核验",
+      "summary": "比较两个目录并预览差异后执行同步，支持外置磁盘和网络共享位置。",
+      "updated_date": "2026-12-25",
+      "file": "database/records/competitors/COMP-000009.json",
+      "research_ids": [
+        "RES-20261225-002"
+      ],
+      "idea_ids": []
+    },
+    {
+      "id": "COMP-000010",
+      "title": "Folvane",
+      "category": "文件夹比较与同步",
+      "status": "已核验",
+      "summary": "提供目录差异比较、同步预览、备份撤销、历史、重复文件识别和报告。",
+      "updated_date": "2026-12-25",
+      "file": "database/records/competitors/COMP-000010.json",
+      "research_ids": [
+        "RES-20261225-002"
       ],
       "idea_ids": []
     }
