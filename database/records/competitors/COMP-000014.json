@@ -1,0 +1,35 @@
+{
+  "id": "COMP-000014",
+  "name": "Boxwitness",
+  "vendor": "Boxwitness",
+  "category": "电商履约 / 扫码打包核验与证据",
+  "platforms": [
+    "Web",
+    "Shopify",
+    "WooCommerce",
+    "eBay",
+    "Etsy",
+    "ShipStation"
+  ],
+  "official_url": "https://boxwitness.com/",
+  "store_url": "",
+  "core_features": [
+    "扫描或识别订单与商品条码",
+    "按订单核对商品和数量，错件/多件/缺件时提示",
+    "记录打包视频及逐件时间戳照片",
+    "可生成与订单关联的记录并支持客户开箱录像",
+    "支持多种电商平台集成"
+  ],
+  "pricing_evidence": [
+    "官网页面提供免费开始入口；具体付费价格需在后续访问时确认。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-26",
+  "source_urls": [
+    "https://boxwitness.com/"
+  ],
+  "related_ideas": [
+    "IDEA-000004"
+  ],
+  "notes": "直接竞品。官网描述扫码核验、照片/视频和订单记录，功能覆盖较完整；新创意必须证明更适合不需要平台集成的本地微型卖家，而不能只以换 UI 或本地化作为差异。"
+}
