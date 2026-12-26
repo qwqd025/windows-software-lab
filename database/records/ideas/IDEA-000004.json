@@ -1,0 +1,122 @@
+{
+  "id": "IDEA-000004",
+  "title": "打包复核",
+  "core_features": [
+    "导入订单 CSV 并映射订单号、SKU、品名和数量",
+    "通过 USB 键盘式扫码枪或手动输入逐项核对 SKU 与数量",
+    "缺件、多件和错件时阻止完成并显示差异",
+    "完成复核后关联订单号保存照片、时间和复核清单",
+    "导出单笔订单的复核记录与图片证据包"
+  ],
+  "category": "电商履约 / 订单打包核验",
+  "status": "新发现",
+  "created_date": "2026-12-26",
+  "updated_date": "2026-12-26",
+  "research_ids": [
+    "RES-20261226-001"
+  ],
+  "competitor_ids": [
+    "COMP-000013",
+    "COMP-000014"
+  ],
+  "target_users": [
+    "每天处理少量至中等数量多 SKU 订单的独立网店和手工制品卖家",
+    "没有完整 WMS、仍通过订单 CSV 与人工拣货打包的小型发货团队"
+  ],
+  "usage_scenarios": [
+    "打包前导入当天订单，按订单逐件扫码核对",
+    "多件套、定制品或易混淆 SKU 发货前复核",
+    "顾客提出少件、错件或包装争议时，按订单号查找当时的核验记录"
+  ],
+  "problem_statement": "小型卖家在多订单连续打包时，容易漏放、错放或混淆不同订单的商品；事后仅凭记忆难以还原某单是否逐项核对。拍照或录像可留下记录，但如果没有把订单、SKU、数量和复核动作关联起来，检索与复盘仍然困难。",
+  "input_process_output": {
+    "input": "订单 CSV（订单号、SKU、名称、数量）及扫码输入；可选摄像头照片",
+    "process": "订单队列、扫码匹配、数量累计、缺件/错件提示、人工完成确认、按订单关联照片和时间",
+    "output": "已复核/未完成订单清单，以及按订单号导出的复核记录和图片文件"
+  },
+  "differentiation_hypothesis": "面向不愿接入 Shopify/WMS、不需要云端录像平台的微型卖家，提供 Windows 本地 CSV 驱动的扫码复核台；不做订单同步、物流、客服或库存管理。差异化仍待验证，现有桌面开源和 SaaS 产品已经覆盖部分核心功能。",
+  "mvp": [
+    "CSV 导入及字段映射",
+    "扫码枪 SKU/数量核对",
+    "差异阻止完成与人工例外确认",
+    "订单级照片和核验记录",
+    "导出复核清单/证据包"
+  ],
+  "demand_evidence": [
+    {
+      "source": "Reddit r/EtsySellers：Buyers claiming missing parts",
+      "date": "2026-10-02",
+      "url": "https://www.reddit.com/r/EtsySellers/comments/1ww4ufr/buyers_claiming_missing_parts/",
+      "level": "C",
+      "evidence": "卖家描述买家反映包裹少件，考虑发货前拍照；回复者提到逐项勾选和随包附清单，但每日多单时增加操作负担。"
+    },
+    {
+      "source": "Reddit r/EtsySellers：Customer says they only received one of their two items",
+      "date": "2026-03-01",
+      "url": "https://www.reddit.com/r/EtsySellers/comments/1rhoocz",
+      "level": "C",
+      "evidence": "卖家描述组合订单少件争议，回复分享逐单拍摄装箱过程的做法；属于个案讨论。"
+    },
+    {
+      "source": "Reddit r/EtsySellers：Always take videos of your packing process",
+      "date": "2026-08-01",
+      "url": "https://www.reddit.com/r/EtsySellers/comments/1vc9d2e",
+      "level": "C",
+      "evidence": "卖家讨论订单装箱录像和少件争议，也有回复质疑录像能否被平台采信及其额外成本，提供了反证。"
+    }
+  ],
+  "duplicate_check": {
+    "status": "与现有创意不重复；与多项竞品部分重叠",
+    "matched_ideas": [],
+    "matched_competitors": [
+      "COMP-000013",
+      "COMP-000014"
+    ],
+    "notes": "IDEA-000001 PDF拆分、IDEA-000002 长路径检测、IDEA-000003 回款核对的用户任务、输入输出不同。与打包录像/扫码核验产品存在明显功能重叠，因此仅以本地 CSV 驱动、无平台集成的微型卖家工作流作为待验证切口；不得将其描述为竞品空白。"
+  },
+  "expert_reviews": [
+    {
+      "role": "市场研究专家",
+      "conclusion": "2026 年多个卖家讨论出现少件争议、逐单拍照/录像和人工勾选做法；样本为社区个案，不能推断发生率或市场规模。"
+    },
+    {
+      "role": "用户需求专家",
+      "conclusion": "目标用户和触发场景清楚；需验证卖家每天订单量、错发频率、当前复核耗时，以及照片/视频对平台纠纷是否真正有帮助。"
+    },
+    {
+      "role": "创意分析专家",
+      "conclusion": "把订单 CSV、逐项扫码核验和订单级可检索记录组合为单一桌面任务；与单纯录像记录不同，但仍有直接功能重叠，需用用户测试证明流程更简单。"
+    },
+    {
+      "role": "竞品分析专家",
+      "conclusion": "Boxwitness、PackCheckr、ShipHero 已提供扫码核验和照片/视频记录；PackingProof 已有 Windows WPF 桌面客户端。竞争强，不得把离线/桌面作为已证实的独占优势。"
+    },
+    {
+      "role": "技术评估专家",
+      "conclusion": "C#/.NET 可通过键盘式扫码枪输入、CSV 解析、本地 SQLite/文件目录和摄像头 API 实现；主要工作量为摄像头兼容、订单数据映射、记录可靠性和证据导出。"
+    },
+    {
+      "role": "商业分析专家",
+      "conclusion": "错发重寄和客服调查可能带来成本，但付费意愿未知；竞品免费层与开源方案压低简单工具的收费空间。"
+    },
+    {
+      "role": "合规审核专家",
+      "conclusion": "本地照片可能包含姓名、地址、订单信息；需最小化采集、可配置保留期、删除与导出控制、隐私声明，并避免宣传为平台认可的法律证据。"
+    },
+    {
+      "role": "质量审核专家",
+      "conclusion": "方案具体，证据与推断分开，具备新发现入库条件；竞品重叠较高，不建议立项。"
+    }
+  ],
+  "score": null,
+  "decision": "新发现；待验证，不代表值得推荐或立项。",
+  "risks": [
+    "Boxwitness、PackCheckr 已覆盖扫码核验与照片记录",
+    "PackingProof 已有 Windows 桌面开源方案，离线本地优势并非空白",
+    "拍照/录像不必然构成电商平台认可的争议证据",
+    "扫码枪型号、摄像头和订单 CSV 格式差异增加兼容测试成本",
+    "订单照片可能含个人信息，需控制采集、保存和访问"
+  ],
+  "next_action": "访谈至少 5 名每天处理多 SKU 订单的独立卖家；观察其实际打包流程，记录订单量、漏放/错放事件、每单复核耗时和现有工具；用相同 CSV 样例比较手工清单、PackingProof、Boxwitness/PackCheckr，验证是否存在愿意为本地轻量流程付费的明确细分人群。",
+  "summary": "导入订单 CSV 后逐项扫码核对 SKU 与数量，完成复核时按订单保存清单和照片记录，便于发货前发现错漏及事后查找。"
+}
