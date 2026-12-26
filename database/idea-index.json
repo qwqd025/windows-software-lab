@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-25",
-  "total": 3,
+  "last_updated": "2026-12-26",
+  "total": 4,
   "records": [
     {
       "id": "IDEA-000001",
@@ -49,6 +49,22 @@
       "competitor_ids": [
         "COMP-000011",
         "COMP-000012"
+      ]
+    },
+    {
+      "id": "IDEA-000004",
+      "title": "打包复核",
+      "category": "电商履约 / 订单打包核验",
+      "status": "新发现",
+      "summary": "导入订单 CSV 后逐项扫码核对 SKU 与数量，完成复核时按订单保存清单和照片记录，便于发货前发现错漏及事后查找。",
+      "updated_date": "2026-12-26",
+      "file": "database/records/ideas/IDEA-000004.json",
+      "research_ids": [
+        "RES-20261226-001"
+      ],
+      "competitor_ids": [
+        "COMP-000013",
+        "COMP-000014"
       ]
     }
   ]
