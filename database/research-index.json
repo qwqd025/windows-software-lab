@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-25",
-  "total": 5,
+  "last_updated": "2026-12-26",
+  "total": 6,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -78,6 +78,22 @@
       "competitor_ids": [
         "COMP-000011",
         "COMP-000012"
+      ]
+    },
+    {
+      "id": "RES-20261226-001",
+      "title": "Windows 小型卖家履约、库存追溯与周期服务管理多方向创意发现",
+      "category": "电商履约与小企业运营",
+      "status": "已完成",
+      "summary": "扫描订单打包复核、按订单追踪出库批次、客户周期服务提醒三个方向，提出三个候选并新增 IDEA-000004 打包复核（新发现）。",
+      "updated_date": "2026-12-26",
+      "file": "research/daily/RES-20261226-001.md",
+      "idea_ids": [
+        "IDEA-000004"
+      ],
+      "competitor_ids": [
+        "COMP-000013",
+        "COMP-000014"
       ]
     }
   ]
