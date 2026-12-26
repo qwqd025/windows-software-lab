@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-25",
-  "total": 12,
+  "last_updated": "2026-12-26",
+  "total": 14,
   "records": [
     {
       "id": "COMP-000001",
@@ -169,6 +169,36 @@
       ],
       "idea_ids": [
         "IDEA-000003"
+      ]
+    },
+    {
+      "id": "COMP-000013",
+      "title": "PackingProof Desktop",
+      "category": "电商履约 / 打包录像与证据记录",
+      "status": "已核验",
+      "summary": "Windows WPF/.NET 桌面客户端，按运单条码触发打包录像并按运单号归档。",
+      "updated_date": "2026-12-26",
+      "file": "database/records/competitors/COMP-000013.json",
+      "research_ids": [
+        "RES-20261226-001"
+      ],
+      "idea_ids": [
+        "IDEA-000004"
+      ]
+    },
+    {
+      "id": "COMP-000014",
+      "title": "Boxwitness",
+      "category": "电商履约 / 扫码打包核验与证据",
+      "status": "已核验",
+      "summary": "按订单扫码核对商品和数量，记录打包视频及照片，并关联订单和电商平台。",
+      "updated_date": "2026-12-26",
+      "file": "database/records/competitors/COMP-000014.json",
+      "research_ids": [
+        "RES-20261226-001"
+      ],
+      "idea_ids": [
+        "IDEA-000004"
       ]
     }
   ]
