@@ -1,0 +1,33 @@
+{
+  "id": "COMP-000013",
+  "name": "PackingProof Desktop",
+  "vendor": "PackingProof",
+  "category": "电商履约 / 打包录像与证据记录",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Android",
+    "iOS"
+  ],
+  "official_url": "https://github.com/PackingProof/PackingProof-Desktop",
+  "store_url": "",
+  "core_features": [
+    "Windows WPF/.NET 桌面客户端",
+    "扫描运输标签条码后启动打包录像",
+    "按运单号归档视频",
+    "支持语音订单备注及局域网播放/备份等生态功能",
+    "项目 README 表示可从 GitHub/Gitee 下载并可通过 Microsoft Store 安装"
+  ],
+  "pricing_evidence": [
+    "GitHub 仓库说明项目免费开源；具体许可证需在正式复用代码前核对仓库 LICENSE 与依赖。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-26",
+  "source_urls": [
+    "https://github.com/PackingProof/PackingProof-Desktop/blob/main/README.en.md"
+  ],
+  "related_ideas": [
+    "IDEA-000004"
+  ],
+  "notes": "Windows 桌面相邻/直接竞品。主要侧重按运单号录像归档，不应误述为仅拍照。该仓库的许可证和当前发行版状态需在进一步评估时复核。"
+}
