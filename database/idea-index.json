@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-26",
-  "total": 4,
+  "last_updated": "2026-12-27",
+  "total": 5,
   "records": [
     {
       "id": "IDEA-000001",
@@ -65,6 +65,21 @@
       "competitor_ids": [
         "COMP-000013",
         "COMP-000014"
+      ]
+    },
+    {
+      "id": "IDEA-000005",
+      "title": "量具异常追溯",
+      "category": "制造质量 / 量具超差影响范围追溯",
+      "status": "新发现",
+      "summary": "导入量具校准记录与生产检验记录，关联量具、工单和批次，在量具超差时列出可能受影响的历史记录及证据缺口，供质量人员复核。",
+      "updated_date": "2026-12-27",
+      "file": "database/records/ideas/IDEA-000005.json",
+      "research_ids": [
+        "RES-20261227-001"
+      ],
+      "competitor_ids": [
+        "COMP-000015"
       ]
     }
   ]
