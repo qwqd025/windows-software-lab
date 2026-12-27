@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-26",
-  "total": 14,
+  "last_updated": "2026-12-27",
+  "total": 15,
   "records": [
     {
       "id": "COMP-000001",
@@ -199,6 +199,21 @@
       ],
       "idea_ids": [
         "IDEA-000004"
+      ]
+    },
+    {
+      "id": "COMP-000015",
+      "title": "GAGEtrak",
+      "category": "制造质量 / 量具校准管理与追溯",
+      "status": "已核验",
+      "summary": "管理量具及校准历史，通过发放/归还记录关联量具使用情况，并可在量具超差时生成可能受影响零件的追溯/召回报告。",
+      "updated_date": "2026-12-27",
+      "file": "database/records/competitors/COMP-000015.json",
+      "research_ids": [
+        "RES-20261227-001"
+      ],
+      "idea_ids": [
+        "IDEA-000005"
       ]
     }
   ]
