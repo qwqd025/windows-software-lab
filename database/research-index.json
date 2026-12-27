@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-26",
-  "total": 6,
+  "last_updated": "2026-12-27",
+  "total": 7,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -94,6 +94,21 @@
       "competitor_ids": [
         "COMP-000013",
         "COMP-000014"
+      ]
+    },
+    {
+      "id": "RES-20261227-001",
+      "title": "Windows 制造质量追溯、文件到期合规与国际包裹清单多方向创意发现",
+      "category": "制造质量与小型业务工作流",
+      "status": "已完成",
+      "summary": "扫描量具超差历史影响追溯、供应商证书到期清单和国际包裹多箱装箱清单，提出三个候选并新增 IDEA-000005 量具异常追溯（新发现）。",
+      "updated_date": "2026-12-27",
+      "file": "research/daily/RES-20261227-001.md",
+      "idea_ids": [
+        "IDEA-000005"
+      ],
+      "competitor_ids": [
+        "COMP-000015"
       ]
     }
   ]
