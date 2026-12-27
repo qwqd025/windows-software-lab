@@ -1,0 +1,33 @@
+{
+  "id": "COMP-000015",
+  "name": "GAGEtrak",
+  "vendor": "CyberMetrics",
+  "category": "制造质量 / 量具校准管理与追溯",
+  "platforms": [
+    "Windows 桌面",
+    "局域网部署（具体版本/配置依官方方案）"
+  ],
+  "official_url": "https://gagetrak.com/",
+  "store_url": "",
+  "core_features": [
+    "管理量具、人员、工具、供应商和校准计划",
+    "记录校准历史、As-Found 状态、校准结果和证书",
+    "通过量具发放/归还记录追踪使用情况",
+    "按量具使用记录建立制造追溯，超差时生成可能受影响零件的召回报告",
+    "提供校准到期列表、提醒、报告及不同版本的管理能力"
+  ],
+  "pricing_evidence": [
+    "官网提供免费演示/试用入口；Pro 页面说明提供永久许可和订阅许可，具体价格需联系销售，未发现可核验公开价。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-27",
+  "source_urls": [
+    "https://gagetrak.com/",
+    "https://gagetrak.com/features/",
+    "https://gagetrak.com/wp-content/uploads/GAGEtrak_6.8_Getting_Started_Guide.pdf"
+  ],
+  "related_ideas": [
+    "IDEA-000005"
+  ],
+  "notes": "直接竞品。官方历史 Getting Started Guide 明确说明可基于量具发放/归还与 Part No. 记录建立制造追溯，并在量具超差时生成可能被错误测量零件的召回报告。官网当前产品线包括 Pro 与 Lite。该能力意味着新创意不能宣称超差影响追溯为空白；可能的细分假设仅是无需替换既有系统、导入现有 CSV/Excel 做一次性调查。"
+}
