@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-27",
-  "total": 5,
+  "last_updated": "2026-12-28",
+  "total": 6,
   "records": [
     {
       "id": "IDEA-000001",
@@ -80,6 +80,21 @@
       ],
       "competitor_ids": [
         "COMP-000015"
+      ]
+    },
+    {
+      "id": "IDEA-000006",
+      "title": "工地影像归档",
+      "category": "建筑施工 / 项目照片与现场证据整理",
+      "status": "新发现",
+      "summary": "批量导入分散在手机、相机和聊天导出文件夹中的现场照片，按项目、时间、区域和事项建立可检索时间线，并导出带来源信息的照片记录资料包。",
+      "updated_date": "2026-12-28",
+      "file": "database/records/ideas/IDEA-000006.json",
+      "research_ids": [
+        "RES-20261228-001"
+      ],
+      "competitor_ids": [
+        "COMP-000016"
       ]
     }
   ]
