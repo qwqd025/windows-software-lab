@@ -1,0 +1,30 @@
+{
+  "id": "COMP-000016",
+  "name": "FieldPix",
+  "vendor": "FieldPix",
+  "category": "建筑施工 / 现场照片与每日施工日志",
+  "platforms": [
+    "Web/云端服务（以官方当前产品页面为准）",
+    "移动端现场照片采集流程"
+  ],
+  "official_url": "https://fieldpix.org/daily-log",
+  "store_url": "",
+  "core_features": [
+    "将现场照片按项目和日期归档",
+    "使用照片时间、地点、人员、标签和说明生成每日施工日志草稿",
+    "支持人工审核、编辑并导出 PDF 或分享链接",
+    "记录现场工作、人员、延误、材料设备和后续事项"
+  ],
+  "pricing_evidence": [
+    "官网显示14天试用；页面标价每月49.99美元，最多5名团队成员（核查日期2026-12-28）。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-28",
+  "source_urls": [
+    "https://fieldpix.org/daily-log"
+  ],
+  "related_ideas": [
+    "IDEA-000006"
+  ],
+  "notes": "与工地影像归档存在部分重叠。FieldPix 的主流程是现场拍摄/照片收集并生成每日施工日志，强调团队现场记录和云端分享；IDEA-000006 假设聚焦 Windows 端对既有分散照片进行事后批量归档、回查和证据包导出。该差异尚未通过用户验证。"
+}
