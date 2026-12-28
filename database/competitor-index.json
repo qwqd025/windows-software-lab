@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-27",
-  "total": 15,
+  "last_updated": "2026-12-28",
+  "total": 16,
   "records": [
     {
       "id": "COMP-000001",
@@ -214,6 +214,21 @@
       ],
       "idea_ids": [
         "IDEA-000005"
+      ]
+    },
+    {
+      "id": "COMP-000016",
+      "title": "FieldPix",
+      "category": "建筑施工 / 现场照片与每日施工日志",
+      "status": "已核验",
+      "summary": "将现场照片的时间、地点、标签和说明整理为每日施工日志，支持人工审核及 PDF/链接分享。",
+      "updated_date": "2026-12-28",
+      "file": "database/records/competitors/COMP-000016.json",
+      "research_ids": [
+        "RES-20261228-001"
+      ],
+      "idea_ids": [
+        "IDEA-000006"
       ]
     }
   ]
