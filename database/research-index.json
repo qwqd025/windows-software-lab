@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-27",
-  "total": 7,
+  "last_updated": "2026-12-28",
+  "total": 8,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -109,6 +109,21 @@
       ],
       "competitor_ids": [
         "COMP-000015"
+      ]
+    },
+    {
+      "id": "RES-20261228-001",
+      "title": "Windows 工地影像归档、3D 打印报价与施工资料收集多方向创意发现",
+      "category": "建筑施工与小型专业工作室",
+      "status": "已完成",
+      "summary": "扫描施工照片事后归档、3D 打印报价核算、施工邮件资料预审三个方向，提出三个候选并新增 IDEA-000006 工地影像归档（新发现）。",
+      "updated_date": "2026-12-28",
+      "file": "research/daily/RES-20261228-001.md",
+      "idea_ids": [
+        "IDEA-000006"
+      ],
+      "competitor_ids": [
+        "COMP-000016"
       ]
     }
   ]
