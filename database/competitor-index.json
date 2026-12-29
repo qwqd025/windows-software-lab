@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-28",
-  "total": 16,
+  "last_updated": "2026-12-29",
+  "total": 17,
   "records": [
     {
       "id": "COMP-000001",
@@ -229,6 +229,21 @@
       ],
       "idea_ids": [
         "IDEA-000006"
+      ]
+    },
+    {
+      "id": "COMP-000017",
+      "title": "EZRentOut",
+      "category": "设备租赁 / 设备交接检查与租赁运营",
+      "status": "已核验",
+      "summary": "支持设备租出前与归还后的检查清单、照片上传及检查记录查看，并提供完整设备租赁运营功能。",
+      "updated_date": "2026-12-29",
+      "file": "database/records/competitors/COMP-000017.json",
+      "research_ids": [
+        "RES-20261229-001"
+      ],
+      "idea_ids": [
+        "IDEA-000007"
       ]
     }
   ]
