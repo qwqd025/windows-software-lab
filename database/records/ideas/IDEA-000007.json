@@ -1,0 +1,133 @@
+{
+  "id": "IDEA-000007",
+  "title": "租赁验收",
+  "core_features": [
+    "按设备编号建立租出前和归还后的检查单，支持不同设备类型使用不同检查项目",
+    "记录设备外观、配件、仪表读数、清洁状态及异常说明",
+    "分别附加租出与归还时的照片，并并排查看同一检查项目的前后差异",
+    "标记新增损坏、缺失配件和待维修事项，保留检查人及时间",
+    "导出单次租赁的验收记录供内部复核和客户沟通，不自动认定责任或扣除押金"
+  ],
+  "category": "设备租赁 / 设备交接与归还状态验收",
+  "status": "新发现",
+  "created_date": "2026-12-29",
+  "updated_date": "2026-12-29",
+  "research_ids": [
+    "RES-20261229-001"
+  ],
+  "competitor_ids": [
+    "COMP-000017"
+  ],
+  "target_users": [
+    "没有完整租赁 ERP、使用纸质表格或 Excel 管理少量至中等规模工具/设备出租业务的门店负责人和库房交接人员",
+    "需要在设备租出与归还时记录状态、附件和仪表读数，以便复核差异的小型设备租赁商"
+  ],
+  "usage_scenarios": [
+    "发电机、清洁设备、园林工具或活动器材出租前，工作人员按设备类别完成交接检查并记录已有磨损",
+    "设备归还时，工作人员对照租出记录逐项检查，标出新增损坏、缺件或读数变化",
+    "客户对损坏责任提出异议时，按设备编号和租赁单导出两次验收记录供人工核对"
+  ],
+  "problem_statement": "小型设备租赁商在设备交接时可能依赖纸面清单、手机照片和口头说明。归还后发现损坏或配件缺失时，如果租出前后的检查项目、照片和设备编号没有关联，工作人员需要从聊天记录和文件夹拼凑情况，难以快速复核差异。该问题有真实用户讨论线索，但样本有限，不能推断发生率或市场规模。",
+  "input_process_output": {
+    "input": "设备编号、租赁单号、设备类型检查模板、租出/归还检查结果、仪表读数、照片和人工说明",
+    "process": "按设备模板逐项检查，关联租赁单和时间，保存租出/归还两份记录，对照项目差异并标记待复核项",
+    "output": "设备交接历史、前后差异清单，以及按租赁单导出的验收报告和照片"
+  },
+  "differentiation_hypothesis": "不做预订、库存、客户、账单、押金和维护排程等完整租赁管理；仅为使用现有表格或纸单的小型出租商提供本地交接验收记录。差异化假设是低配置成本、可打印、按设备类型自定义检查模板；EZRentOut 已有非常接近的租出/归还检查功能，尚未证明存在足够未满足细分市场。",
+  "mvp": [
+    "设备/租赁单基础登记与 CSV 导入",
+    "设备类型检查模板及租出/归还两次检查",
+    "照片、读数和异常说明关联",
+    "前后差异清单及 PDF 导出"
+  ],
+  "demand_evidence": [
+    {
+      "source": "Reddit r/smallbusiness：Equipment rental owners: how do you handle deposits and damage disputes?",
+      "date": "2026-11-16",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1xxqkss/equipment_rental_owners_how_do_you_handle/",
+      "level": "C",
+      "evidence": "讨论者提到租出和归还时拍摄带时间照片、记录说明并让客户确认；也指出交接繁忙时漏拍会留下证据缺口。帖子样本有限，未证明普遍程度。"
+    },
+    {
+      "source": "Reddit r/smallbusiness：Small equipment rental: how do you handle deposits and damage disputes?",
+      "date": "2026-12-02",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1y99b25/how_do_you_handle_deposits/",
+      "level": "C",
+      "evidence": "回复提到交接照片、客户确认、书面损坏标准和押金分开记录；属于有限讨论，不等于购买意愿证据。"
+    },
+    {
+      "source": "Reddit r/smallbusiness：Rental business: how do you track equipment maintenance between rentals?",
+      "date": "2026-12-28",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1yvmyjm/how_do_you_track_equipment/",
+      "level": "C",
+      "evidence": "讨论提及归还检查、损坏照片、运行小时/租赁次数、维护放行和设备未完成检查不得再次出租等操作；部分回复为单个经营者经验。"
+    }
+  ],
+  "duplicate_check": {
+    "status": "与现有 IDEA 的核心任务不同；与租赁管理竞品存在直接重叠",
+    "matched_ideas": [
+      "IDEA-000006"
+    ],
+    "matched_competitors": [
+      "COMP-000017"
+    ],
+    "notes": "IDEA-000006 面向施工项目照片的事后归档和事项检索；本创意围绕单台租赁设备在租出/归还两个交接节点的结构化状态检查和差异复核，触发事件、记录字段和输出不同。照片仅是验收记录的一部分，不以通用照片归档为核心。EZRentOut 已有租出/归还检查表和照片记录，不能声称竞品缺失。"
+  },
+  "expert_reviews": [
+    {
+      "role": "市场研究专家",
+      "conclusion": "2026年2月、11月和12月的租赁讨论均出现损坏争议、交接照片及检查记录做法；社区样本有限，不代表行业规模。"
+    },
+    {
+      "role": "用户需求专家",
+      "conclusion": "触发场景明确为租出与归还交接；需现场观察忙时漏检率、每次检查耗时和记录是否真的用于争议复核。"
+    },
+    {
+      "role": "创意分析专家",
+      "conclusion": "将完整租赁运营缩小为设备交接验收与前后差异记录，避免复制预订、账单、库存和维护系统。"
+    },
+    {
+      "role": "竞品分析专家",
+      "conclusion": "EZRentOut 官方文档明确支持租出和归还检查表、照片字段及历史记录；Booqable 支持归还时登记损坏和备注。竞争直接且强。"
+    },
+    {
+      "role": "技术评估专家",
+      "conclusion": "C#/.NET 可实现模板、设备编号、照片附件、时间戳和 PDF 报告；需验证摄像头权限、照片存储策略、打印和多人员操作冲突。"
+    },
+    {
+      "role": "商业分析专家",
+      "conclusion": "损坏争议可能带来成本，但小型租赁商数量、单次检查价值和付费意愿未知；免费表格/纸单是强替代。"
+    },
+    {
+      "role": "合规审核专家",
+      "conclusion": "照片可能包含客户、人员和现场信息；默认本地存储，限制访问并提供删除/导出。不得宣称记录自动证明客户责任或替代租赁合同。"
+    },
+    {
+      "role": "质量审核专家",
+      "conclusion": "候选具备明确用户、输入输出和 MVP，允许新发现入库；与成熟竞品高度重叠，不建议立项。"
+    }
+  ],
+  "score": {
+    "demand_realism_and_pain": 15,
+    "differentiation_and_competition": 7,
+    "target_user_and_frequency": 6,
+    "commercial_space": 6,
+    "development_feasibility": 13,
+    "maintenance_sustainability": 7,
+    "compliance_and_other_risks": 3,
+    "total": 57,
+    "scale": 100,
+    "notes": "结构化初评，不是统计测量。竞品覆盖直接，证据以有限社区讨论为主，市场规模与付费意愿未知。"
+  },
+  "decision": "新发现；待验证，不代表值得推荐或立项。",
+  "risks": [
+    "EZRentOut 已提供租出/归还检查、照片和检查记录，直接竞品能力成熟",
+    "Booqable 已支持归还损坏记录和备注",
+    "纸质表格、手机拍照和租赁管理 SaaS 均可替代",
+    "照片和客户确认不必然构成法律责任认定",
+    "设备检查模板差异大，模板维护和用户配置可能增加复杂度",
+    "租赁照片和客户信息需本地安全保存并提供删除机制"
+  ],
+  "next_action": "访谈至少5家小型工具/设备出租商，观察一次真实租出和归还流程，记录每台检查耗时、漏检/损坏争议频率、现有表格字段和客户确认方式；用同一设备样例比较纸单、EZRentOut及拟议轻量流程。只有确认完整租赁系统过重且存在独立购买者时才升级。",
+  "summary": "按设备编号建立租出前与归还后的检查记录，关联照片、读数和异常说明，自动列出前后差异并导出验收报告。"
+}
