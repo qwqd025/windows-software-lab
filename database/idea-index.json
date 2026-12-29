@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-28",
-  "total": 6,
+  "last_updated": "2026-12-29",
+  "total": 7,
   "records": [
     {
       "id": "IDEA-000001",
@@ -95,6 +95,21 @@
       ],
       "competitor_ids": [
         "COMP-000016"
+      ]
+    },
+    {
+      "id": "IDEA-000007",
+      "title": "租赁验收",
+      "category": "设备租赁 / 设备交接与归还状态验收",
+      "status": "新发现",
+      "summary": "按设备编号建立租出前与归还后的检查记录，关联照片、读数和异常说明，自动列出前后差异并导出验收报告。",
+      "updated_date": "2026-12-29",
+      "file": "database/records/ideas/IDEA-000007.json",
+      "research_ids": [
+        "RES-20261229-001"
+      ],
+      "competitor_ids": [
+        "COMP-000017"
       ]
     }
   ]
