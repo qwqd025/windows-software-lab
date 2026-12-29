@@ -1,0 +1,32 @@
+{
+  "id": "COMP-000017",
+  "name": "EZRentOut",
+  "vendor": "EZO",
+  "category": "设备租赁 / 设备交接检查与租赁运营",
+  "platforms": [
+    "Web 应用",
+    "iOS/Android 移动应用"
+  ],
+  "official_url": "https://ezo.io/ezrentout/",
+  "store_url": "",
+  "core_features": [
+    "为设备类型配置租出前与归还后的检查清单，支持必填项、是/否字段和照片上传",
+    "在租赁订单中执行租出检查和归还检查，并查看已完成的检查记录",
+    "关联设备、租赁订单、维护工单和损坏照片",
+    "提供设备租赁订单、库存、维护、计费和客户管理等完整工作流"
+  ],
+  "pricing_evidence": [
+    "官方页面提供免费试用，但本轮未核实可公开读取的完整价格表；价格标记为未知。"
+  ],
+  "user_feedback_evidence": [],
+  "checked_date": "2026-12-29",
+  "source_urls": [
+    "https://ezo.io/ezrentout/docs/set-up-and-perform-equipment-inspections/",
+    "https://ezo.io/ezrentout/",
+    "https://ezo.io/ezrentout/features/"
+  ],
+  "related_ideas": [
+    "IDEA-000007"
+  ],
+  "notes": "官方帮助文档说明可为设备组建立检查表，在租出和归还时分别检查；字段可包括是/否和照片上传，完成后可查看两次检查记录。其功能与 IDEA-000007 直接重叠，是重要反证。EZRentOut 是完整租赁运营平台；IDEA-000007 假设面向只需要交接验收、不需要完整租赁 ERP 的小型出租商，但该细分需求和购买意愿尚未验证。"
+}
