@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-28",
-  "total": 8,
+  "last_updated": "2026-12-29",
+  "total": 9,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -124,6 +124,21 @@
       ],
       "competitor_ids": [
         "COMP-000016"
+      ]
+    },
+    {
+      "id": "RES-20261229-001",
+      "title": "Windows 设备租赁验收、食品批次追溯与摄影交付多方向创意发现",
+      "category": "设备租赁与专业工作流",
+      "status": "已完成",
+      "summary": "扫描设备租赁交接验收、食品制造批次追溯/模拟召回、摄影师批量选片交付三个方向，提出三个候选并新增 IDEA-000007 租赁验收（新发现）。",
+      "updated_date": "2026-12-29",
+      "file": "research/daily/RES-20261229-001.md",
+      "idea_ids": [
+        "IDEA-000007"
+      ],
+      "competitor_ids": [
+        "COMP-000017"
       ]
     }
   ]
