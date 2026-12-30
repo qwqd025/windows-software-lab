@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-29",
-  "total": 9,
+  "last_updated": "2026-12-30",
+  "total": 10,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -139,6 +139,21 @@
       ],
       "competitor_ids": [
         "COMP-000017"
+      ]
+    },
+    {
+      "id": "RES-20261230-001",
+      "title": "商业印刷规格核对、票据归档与音频交付检查多方向创意发现",
+      "category": "商业印刷与专业文件工作流",
+      "status": "已完成",
+      "summary": "扫描印刷订单规格核对、票据归档和 WAV 元数据一致性三个方向，提出三个候选并新增 IDEA-000008 印前核单（新发现）。",
+      "updated_date": "2026-12-30",
+      "file": "research/daily/RES-20261230-001.md",
+      "idea_ids": [
+        "IDEA-000008"
+      ],
+      "competitor_ids": [
+        "COMP-000018"
       ]
     }
   ]
