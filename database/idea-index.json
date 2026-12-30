@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-29",
-  "total": 7,
+  "last_updated": "2026-12-30",
+  "total": 8,
   "records": [
     {
       "id": "IDEA-000001",
@@ -110,6 +110,21 @@
       ],
       "competitor_ids": [
         "COMP-000017"
+      ]
+    },
+    {
+      "id": "IDEA-000008",
+      "title": "印前核单",
+      "category": "商业印刷 / 订单规格复核",
+      "status": "新发现",
+      "summary": "对照客户采购订单、已确认报价和内部生产工单，检查数量、尺寸、材料、装订及交期等规格差异，生成印前放行核对单。",
+      "updated_date": "2026-12-30",
+      "file": "database/records/ideas/IDEA-000008.json",
+      "research_ids": [
+        "RES-20261230-001"
+      ],
+      "competitor_ids": [
+        "COMP-000018"
       ]
     }
   ]
