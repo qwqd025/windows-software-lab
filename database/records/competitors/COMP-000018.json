@@ -1,0 +1,35 @@
+{
+  "id": "COMP-000018",
+  "name": "Ziflow",
+  "title": "Ziflow",
+  "category": "商业印刷 / 在线校样、版本比较与审批",
+  "platform": [
+    "Web"
+  ],
+  "website": "https://www.ziflow.com/use-cases/print",
+  "core_features": [
+    "面向印刷品的在线校样与客户反馈",
+    "并排/版本比较及版本控制",
+    "审批工作流、审计记录和权限管理",
+    "支持印刷项目附件与校样审批"
+  ],
+  "pricing": "本次核查页面未提供可确认的公开标准价格；需向供应商询价。",
+  "user_feedback_evidence": "本次未独立核验第三方用户评价；不据此推断满意度。",
+  "verification_date": "2026-12-30",
+  "sources": [
+    {
+      "title": "Ziflow Proofing and Approval Software for Print Shops",
+      "url": "https://www.ziflow.com/use-cases/print",
+      "date": "核查日期 2026-12-30",
+      "level": "A",
+      "evidence": "官方页面描述印刷校样、版本比较、版本控制、审批流程、审计记录、附件及反馈管理。"
+    }
+  ],
+  "idea_ids": [
+    "IDEA-000008"
+  ],
+  "research_ids": [
+    "RES-20261230-001"
+  ],
+  "notes": "属于相邻/部分直接竞品：覆盖校样文件版本与审批，但本次创意还提出客户 PO、报价和生产工单之间的数量/材料/装订/交期字段核对。不可据此声称 Ziflow 不具备其他集成能力；需进一步验证完整 Print MIS 的重叠。"
+}
