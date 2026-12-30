@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-29",
-  "total": 17,
+  "last_updated": "2026-12-30",
+  "total": 18,
   "records": [
     {
       "id": "COMP-000001",
@@ -244,6 +244,21 @@
       ],
       "idea_ids": [
         "IDEA-000007"
+      ]
+    },
+    {
+      "id": "COMP-000018",
+      "title": "Ziflow",
+      "category": "商业印刷 / 在线校样、版本比较与审批",
+      "status": "已核验",
+      "summary": "提供印刷校样、版本比较、版本控制、客户反馈、审批流程、审计记录和项目附件管理。",
+      "updated_date": "2026-12-30",
+      "file": "database/records/competitors/COMP-000018.json",
+      "research_ids": [
+        "RES-20261230-001"
+      ],
+      "idea_ids": [
+        "IDEA-000008"
       ]
     }
   ]
