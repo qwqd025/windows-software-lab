@@ -1,0 +1,134 @@
+{
+  "id": "IDEA-000009",
+  "title": "表格移交检查",
+  "category": "办公效率 / Excel 工作簿交接与依赖检查",
+  "status": "新发现",
+  "created_date": "2026-12-31",
+  "updated_date": "2026-12-31",
+  "research_ids": [
+    "RES-20261231-001"
+  ],
+  "competitor_ids": [],
+  "core_features": [
+    "只读扫描 Excel 工作簿的外部工作簿链接、数据连接、查询、宏标记、隐藏工作表及命名区域等交接风险",
+    "检查外部引用路径是否存在，并区分本机路径、网络路径和相对路径等依赖",
+    "生成交接清单，列出接收方可能无法访问或刷新失败的项目及来源位置",
+    "导出依赖清单和风险报告，不自动删除链接或修改原工作簿"
+  ],
+  "target_users": [
+    "需要把 Excel 报表交给客户、同事或外部会计人员的小企业财务/运营人员",
+    "接手他人维护的多工作表业务文件、需要确认其外部依赖和刷新条件的办公室人员"
+  ],
+  "usage_scenarios": [
+    "将月度报表交给外部会计师前，确认文件是否依赖本机磁盘或未随附的工作簿",
+    "员工离职或岗位交接时，梳理工作簿中的外部链接、查询和隐藏内容",
+    "把工作簿迁移到新电脑或共享目录前，预先检查可能失效的引用和刷新依赖"
+  ],
+  "problem_statement": "小企业大量依赖 Excel 维护财务、运营和业务流程。将工作簿交给他人或迁移到另一台电脑时，隐藏的外部链接、查询连接、宏和本地路径可能导致数据无法刷新或结果与原环境不同。Xero 于 2026-12-10 发布的美国小企业调查称，77%受访者至少将部分业务记录在电子表格中，22%曾遇到电子表格丢失或崩溃，24%经常或总是发现表格错误；这些数据说明电子表格依赖和风险值得关注，但没有直接证明用户愿意购买专门的交接检查工具。",
+  "input_process_output": {
+    "input": "用户选择的 XLSX/XLSM 工作簿及可选的交接目标目录/接收环境信息",
+    "process": "只读解析工作簿结构、外部引用、连接和路径，检查依赖可访问性并归类风险；不执行宏、不刷新外部数据、不修改源文件",
+    "output": "交接风险清单、外部依赖路径表、待随附文件清单和可归档的检查报告"
+  },
+  "differentiation_hypothesis": "区别于以公式审计、财务模型正确性为核心的 Excel 插件，聚焦普通业务工作簿在交接、迁移和外部发送前的可移交性检查；输出接收方可执行的依赖清单。Formula Audit XL、ExcelAnalyzer、Spreadsheet Detective 等已覆盖大量工作簿审计能力，因此差异化和独立购买价值尚未证实，不能仅以独立 Windows 应用或中文界面作为优势。",
+  "mvp": [
+    "只读扫描 XLSX/XLSM 的外部工作簿引用、连接、查询、宏标记、隐藏工作表及命名区域",
+    "检查可识别的本地/网络路径依赖并标记无法访问项",
+    "按严重程度生成交接前检查报告及依赖文件清单",
+    "保留原文件不变，所有风险由用户确认，不自动断开链接"
+  ],
+  "demand_evidence": [
+    {
+      "source": "Xero US, The Spreadsheet Tax",
+      "date": "2026-12-10",
+      "url": "https://www.xero.com/us/media-releases/spreadsheet-tax/",
+      "level": "A",
+      "evidence": "Xero 公布其对 1,000 名美国小企业主的调查：77%至少将部分业务记录在电子表格中；22%经历过电子表格丢失或崩溃；24%经常或总是制作/发现表格错误。该调查由软件供应商发布，存在营销偏差可能；没有直接调查工作簿交接工具的购买意愿。"
+    },
+    {
+      "source": "Microsoft Support, External links found",
+      "date": "核查日期 2026-12-31",
+      "url": "https://support.microsoft.com/en-us/excel/external-links-found",
+      "level": "A",
+      "evidence": "微软说明工作簿外部链接可能存在于单元格、名称、对象、图表标题和图表数据系列中；Document Inspector 能发现部分外部链接，但不会替用户删除。说明外部依赖检查有具体技术对象和手工处理成本。"
+    },
+    {
+      "source": "Microsoft Support, See links between workbooks",
+      "date": "核查日期 2026-12-31",
+      "url": "https://support.microsoft.com/en-us/excel/see-links-between-workbooks",
+      "level": "A",
+      "evidence": "微软说明 Workbook Relationship 可展示工作簿之间及外部数据源的关系，但 Spreadsheet Inquire 仅在部分 Microsoft 365 Apps for enterprise 等版本提供，提示不同 Office 版本的内置能力存在差异。"
+    }
+  ],
+  "duplicate_check": {
+    "status": "与现有 IDEA-000001 至 IDEA-000008 的核心任务不同；与 Excel 审计及工作簿分析竞品存在较强重叠",
+    "matched_ideas": [
+      "IDEA-000001",
+      "IDEA-000002",
+      "IDEA-000003",
+      "IDEA-000004",
+      "IDEA-000005",
+      "IDEA-000006",
+      "IDEA-000007",
+      "IDEA-000008"
+    ],
+    "matched_competitors": [],
+    "notes": "逐项比较现有创意的核心问题、目标用户、输入、处理和输出：PDF拆分、长路径检测、回款核对、打包复核、量具异常追溯、工地影像归档、租赁验收、印前核单均不以 Excel 工作簿跨环境交接依赖为核心。竞品检索发现 Formula Audit XL、ExcelAnalyzer、Spreadsheet Detective、PerfectXL Source Inspector 和 Excel 内置 Inquire 等相邻/直接替代方案；详细比较见研究报告。"
+  },
+  "expert_reviews": [
+    {
+      "role": "市场研究专家",
+      "conclusion": "Xero 2026 调查证明小企业普遍依赖电子表格，但并未直接验证交接检查的市场规模或购买意愿。"
+    },
+    {
+      "role": "用户需求专家",
+      "conclusion": "交接、离职替岗和跨设备迁移是明确触发场景；需要访谈真实接收方，确认外部链接失效是否经常发生。"
+    },
+    {
+      "role": "创意分析专家",
+      "conclusion": "将通用公式审计收窄为交接前可移交性检查，强调依赖清单与接收环境；需证明现有 Excel 功能和审计插件未充分满足。"
+    },
+    {
+      "role": "竞品分析专家",
+      "conclusion": "Formula Audit XL、ExcelAnalyzer、Spreadsheet Detective、PerfectXL Source Inspector 已覆盖多种链接、公式和结构审计，竞争强。"
+    },
+    {
+      "role": "技术评估专家",
+      "conclusion": "可通过 Open XML 读取 XLSX 结构并分析关系、外部链接、隐藏表和连接元数据；XLSM 宏和部分数据连接需要谨慎处理，不能执行宏或擅自刷新。"
+    },
+    {
+      "role": "商业分析专家",
+      "conclusion": "潜在客户群较广，但单次交接频率可能低，免费 Excel 功能及成熟审计插件构成替代；付费意愿未知。"
+    },
+    {
+      "role": "合规审核专家",
+      "conclusion": "工作簿可能包含财务和客户数据，建议全程本地只读处理，不上传文件；不得声称保证公式正确或数据安全。"
+    },
+    {
+      "role": "质量审核专家",
+      "conclusion": "问题、用户、输入输出和 MVP 明确，可作为新发现入库；当前证据不足且竞争强，不建议立项。"
+    }
+  ],
+  "score": {
+    "demand_realism_and_pain": 17,
+    "differentiation_and_competition": 7,
+    "target_user_and_frequency": 6,
+    "commercial_space": 7,
+    "development_feasibility": 13,
+    "maintenance_sustainability": 7,
+    "compliance_and_other_risks": 4,
+    "total": 61,
+    "scale": 100,
+    "notes": "候选阶段结构化估计。行业调查支持电子表格依赖，但未直接证明交接检查需求或付费意愿；现有竞品和 Excel 内置能力较强。"
+  },
+  "decision": "新发现；待验证，不代表值得推荐或立项。",
+  "risks": [
+    "Excel 内置 Document Inspector、Inquire 和成熟第三方审计插件可能已满足目标用户",
+    "不同 Excel 版本、文件格式和外部数据连接结构复杂，可能漏检",
+    "路径存在不等于接收方有权限，路径缺失也不一定代表工作簿不可用",
+    "工作簿可能含宏和敏感财务数据，必须只读分析且不执行宏",
+    "交接场景频率和独立付费意愿未知"
+  ],
+  "next_action": "访谈至少 5 名需要交接或接收 Excel 报表的财务/运营人员，收集 10 份脱敏工作簿，统计外部链接、连接、隐藏内容和路径依赖实际造成的交接失败次数；与目标用户当前 Office 版本的内置功能逐项对照。若内置工具已能低成本完成，或交接问题发生频率极低，则停止升级。",
+  "summary": "在发送、迁移或交接 Excel 工作簿前，只读检查外部链接、查询连接、隐藏内容和路径依赖，生成接收方可用的依赖清单与风险报告。"
+}
