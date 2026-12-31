@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-30",
-  "total": 10,
+  "last_updated": "2026-12-31",
+  "total": 11,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -155,6 +155,19 @@
       "competitor_ids": [
         "COMP-000018"
       ]
+    },
+    {
+      "id": "RES-20261231-001",
+      "title": "Windows 板材余料复用、Excel 工作簿交接与摄影文件完整性交付多方向创意发现",
+      "category": "小企业办公与专业文件交付",
+      "status": "已完成",
+      "summary": "扫描板材余料复用、Excel 工作簿交接依赖、摄影/视频文件完整性交付三个方向，形成三个候选并新增 IDEA-000009 表格移交检查（新发现）。",
+      "updated_date": "2026-12-31",
+      "file": "research/daily/RES-20261231-001.md",
+      "idea_ids": [
+        "IDEA-000009"
+      ],
+      "competitor_ids": []
     }
   ]
 }
