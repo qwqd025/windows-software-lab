@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-30",
-  "total": 8,
+  "last_updated": "2026-12-31",
+  "total": 9,
   "records": [
     {
       "id": "IDEA-000001",
@@ -126,6 +126,19 @@
       "competitor_ids": [
         "COMP-000018"
       ]
+    },
+    {
+      "id": "IDEA-000009",
+      "title": "表格移交检查",
+      "category": "办公效率 / Excel 工作簿交接与依赖检查",
+      "status": "新发现",
+      "summary": "在发送、迁移或交接 Excel 工作簿前，只读检查外部链接、查询连接、隐藏内容和路径依赖，生成接收方可用的依赖清单与风险报告。",
+      "updated_date": "2026-12-31",
+      "file": "database/records/ideas/IDEA-000009.json",
+      "research_ids": [
+        "RES-20261231-001"
+      ],
+      "competitor_ids": []
     }
   ]
 }
