@@ -1,0 +1,36 @@
+{
+  "id": "COMP-000019",
+  "name": "Silverstack XT",
+  "title": "Silverstack XT",
+  "category": "视频制作 / 片场媒体数据管理与素材校验",
+  "platform": [
+    "Windows",
+    "macOS"
+  ],
+  "website": "https://pomfort.com/silverstackxt/",
+  "core_features": [
+    "相机与录音卡素材卸载、备份及校验和验证",
+    "媒体元数据提取、素材库管理、搜索筛选和素材重定位",
+    "素材质量检查、代理/转码工作流及自定义 PDF/HTML 报告",
+    "识别重复片段、组织拍摄日/机组/文件夹结构"
+  ],
+  "pricing": "官网提供临时许可和年度订阅入口；本次页面未确认具体金额。",
+  "user_feedback_evidence": "本次未独立核验第三方评价，不推断用户满意度。",
+  "verification_date": "2027-01-01",
+  "sources": [
+    {
+      "title": "Silverstack XT Features - Pomfort",
+      "url": "https://pomfort.com/silverstackxt/features/",
+      "date": "核查日期 2027-01-01",
+      "level": "A",
+      "evidence": "官方功能页列出素材校验、元数据、资产库、重复片段检测、文件重定位及报告等能力。"
+    }
+  ],
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "research_ids": [
+    "RES-20270101-001"
+  ],
+  "notes": "强直接竞品，定位更专业、覆盖更广；本创意试图聚焦后期接收方的轻量预检，不代表 Silverstack 缺少相关功能。"
+}
