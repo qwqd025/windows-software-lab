@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-31",
-  "total": 9,
+  "last_updated": "2027-01-01",
+  "total": 10,
   "records": [
     {
       "id": "IDEA-000001",
@@ -139,6 +139,22 @@
         "RES-20261231-001"
       ],
       "competitor_ids": []
+    },
+    {
+      "id": "IDEA-000010",
+      "title": "素材接收预检",
+      "category": "视频后期 / 客户素材包接收与开工前检查",
+      "status": "新发现",
+      "summary": "在导入剪辑软件前扫描客户交付的素材盘或文件夹，检查目录混乱、重名、空文件和项目必需文件缺失，生成素材接收预检报告。",
+      "updated_date": "2027-01-01",
+      "file": "database/records/ideas/IDEA-000010.json",
+      "research_ids": [
+        "RES-20270101-001"
+      ],
+      "competitor_ids": [
+        "COMP-000019",
+        "COMP-000020"
+      ]
     }
   ]
 }
