@@ -1,0 +1,36 @@
+{
+  "id": "COMP-000020",
+  "name": "OffShoot",
+  "title": "OffShoot",
+  "category": "视频制作 / 媒体卸载与校验备份",
+  "platform": [
+    "Windows",
+    "macOS"
+  ],
+  "website": "https://hedge.co/products/offshoot",
+  "core_features": [
+    "从相机卡、磁盘和文件夹卸载素材",
+    "向多个目标复制并执行校验和验证",
+    "素材导入及元数据管理",
+    "生成传输记录和媒体校验清单"
+  ],
+  "pricing": "官网提供不同版本和购买入口；本次未确认具体价格。",
+  "user_feedback_evidence": "本次未独立核验第三方评价，不推断用户满意度。",
+  "verification_date": "2027-01-01",
+  "sources": [
+    {
+      "title": "OffShoot - Hedge",
+      "url": "https://hedge.co/products/offshoot",
+      "date": "核查日期 2027-01-01",
+      "level": "A",
+      "evidence": "官方页面描述媒体卸载、备份、校验、元数据管理等功能。"
+    }
+  ],
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "research_ids": [
+    "RES-20270101-001"
+  ],
+  "notes": "直接相邻竞品；重点覆盖安全卸载和备份验证，功能边界与轻量素材接收预检存在重叠。"
+}
