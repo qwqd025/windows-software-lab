@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-31",
-  "total": 11,
+  "last_updated": "2027-01-01",
+  "total": 12,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -168,6 +168,22 @@
         "IDEA-000009"
       ],
       "competitor_ids": []
+    },
+    {
+      "id": "RES-20270101-001",
+      "title": "Windows 视频素材接收预检、金属加工余料盘点与承包商现场交接多方向创意发现",
+      "category": "专业媒体工作流与小型企业运营",
+      "status": "已完成",
+      "summary": "扫描视频素材接收预检、金属加工原材料/余料盘点、小型承包商现场待修交接三个方向，形成三个候选并新增 IDEA-000010 素材接收预检（新发现）。",
+      "updated_date": "2027-01-01",
+      "file": "research/daily/RES-20270101-001.md",
+      "idea_ids": [
+        "IDEA-000010"
+      ],
+      "competitor_ids": [
+        "COMP-000019",
+        "COMP-000020"
+      ]
     }
   ]
 }
