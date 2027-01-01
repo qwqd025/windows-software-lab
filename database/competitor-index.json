@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2026-12-30",
-  "total": 18,
+  "last_updated": "2027-01-01",
+  "total": 20,
   "records": [
     {
       "id": "COMP-000001",
@@ -259,6 +259,36 @@
       ],
       "idea_ids": [
         "IDEA-000008"
+      ]
+    },
+    {
+      "id": "COMP-000019",
+      "title": "Silverstack XT",
+      "category": "视频制作 / 片场媒体数据管理与素材校验",
+      "status": "已核验",
+      "summary": "提供相机素材卸载、备份校验、元数据素材库、重复片段检测、重定位和报告等专业媒体管理功能。",
+      "updated_date": "2027-01-01",
+      "file": "database/records/competitors/COMP-000019.json",
+      "research_ids": [
+        "RES-20270101-001"
+      ],
+      "idea_ids": [
+        "IDEA-000010"
+      ]
+    },
+    {
+      "id": "COMP-000020",
+      "title": "OffShoot",
+      "category": "视频制作 / 媒体卸载与校验备份",
+      "status": "已核验",
+      "summary": "面向视频媒体的卸载工具，支持多目标复制、校验和验证及元数据管理。",
+      "updated_date": "2027-01-01",
+      "file": "database/records/competitors/COMP-000020.json",
+      "research_ids": [
+        "RES-20270101-001"
+      ],
+      "idea_ids": [
+        "IDEA-000010"
       ]
     }
   ]
