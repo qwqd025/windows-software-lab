@@ -1,0 +1,116 @@
+{
+  "id": "IDEA-000011",
+  "title": "到货核验",
+  "category": "小型零售与批发 / 采购到货差异核验",
+  "status": "新发现",
+  "created_date": "2027-01-02",
+  "updated_date": "2027-01-02",
+  "research_ids": [
+    "RES-20270102-001"
+  ],
+  "competitor_ids": [],
+  "core_features": [
+    "导入采购订单或商品清单，按供应商货号、条码或内部 SKU 建立待收货项目",
+    "录入或扫码实际到货数量，支持分批到货并保留每次收货记录",
+    "对照订单数量、送货单数量和实收数量，标记短收、多收、错货、破损及单位/包装规格疑点",
+    "为异常项目添加照片、备注和处理状态，导出差异单供采购或供应商跟进"
+  ],
+  "target_users": [
+    "没有完整 ERP/WMS、依赖采购单和 Excel 管理进货的小型零售店、批发商及工作室",
+    "负责收货、盘点和供应商沟通的店员或采购助理"
+  ],
+  "usage_scenarios": [
+    "供应商送货时，收货人员需要将采购订单、送货单与实际箱数/件数逐项核对",
+    "一张采购单分几次到货，需保留已收、未收和本次收货数量，避免误把部分到货当成全部完成",
+    "发现错货、破损、短少或包装单位变化时，需留存照片和差异记录供供应商处理"
+  ],
+  "problem_statement": "小型商户收货时，订单、送货单和实物数量可能不一致；部分订单分批到货，若直接在库存中按订购数量入账，可能造成库存虚高、漏记欠货或错误商品入库。2026年12月下旬 Shopify 社区关于供应商到货入库的讨论提到，收货流程涉及供应商货号与内部 SKU 匹配、纸面单据与实物计数核对、分批到货、破损和包装规格变化。另一条 2026年9月讨论也提到 PO 分批收货后，已收、未收和待到货数量容易失去一致状态。此证据来自平台社区讨论，尚不能代表所有小商户。",
+  "input_process_output": {
+    "input": "采购订单/商品清单 CSV 或 XLSX、送货单信息、扫码或人工录入的实收数量及异常照片",
+    "process": "按 SKU/供应商货号匹配商品，分别记录订单数、单据数和本次实收数；计算差异并保留分批收货状态；不自动修改会计或库存系统",
+    "output": "本次收货清单、短收/多收/错货/破损异常表、未到货余额及可导出的供应商差异单"
+  },
+  "differentiation_hypothesis": "不做库存、采购、供应商和财务一体化系统；聚焦货物到门店时的三方核对与异常留证，允许先用 CSV/Excel 工作，不要求替换现有 POS/ERP。是否有足够独立价值，需要与 Shopify 原生收货流程、现有库存软件和纸单/Excel 实际比较。",
+  "mvp": [
+    "导入采购单 CSV/XLSX，并映射商品编号、名称、订购数量和包装单位",
+    "按单录入或扫码本次实收数量，支持同一采购单多次收货",
+    "自动显示订购/送货/实收差异及未到货余额，异常由人员确认",
+    "添加破损/错货照片和备注，导出 PDF/CSV 收货差异单"
+  ],
+  "demand_evidence": [
+    {
+      "source": "Shopify Community：How are you getting supplier deliveries into Shopify stock?",
+      "date": "2026-12-19（搜索结果显示约两周前；应以原帖页面日期为准）",
+      "url": "https://community.shopify.com/t/how-are-you-getting-supplier-deliveries-into-shopify-stock/735274",
+      "level": "C",
+      "evidence": "讨论总结指出收货需要匹配供应商货号与内部 SKU、核对纸面单据与实物数量，并处理分批到货、破损和包装规格变化。属于平台社区讨论，未提供独立样本规模。"
+    },
+    {
+      "source": "Shopify Community：PO changes have made partial receiving unnecessarily complicated for makers",
+      "date": "2026-09-17 至 2026-09-22",
+      "url": "https://community.shopify.com/t/po-changes-have-made-partial-receiving-unnecessarily-complicated-for-makers/666212",
+      "level": "C",
+      "evidence": "讨论涉及采购单分批收货后，已订、已收、未收和待到货数量需要持续关联；回复建议用小型 SKU 对账表核对分批收货状态。"
+    }
+  ],
+  "duplicate_check": {
+    "status": "与 IDEA-000004「打包复核」不同：该创意发生在供应商向商户送货的入库环节，对照采购单、送货单和实物；IDEA-000004 发生在商户向消费者发货前，核对订单 SKU 与打包数量。",
+    "matched_ideas": [
+      "IDEA-000004"
+    ],
+    "matched_competitors": [],
+    "notes": "与现有 IDEA-000004 有电商履约相邻关系，但业务方向、触发时点、输入凭证和异常类型不同。当前竞品索引未收录专门独立收货核验产品；Shopify 原生收货功能及各类库存系统属于替代方案，尚未新增竞品档案。"
+  },
+  "expert_reviews": [
+    {
+      "role": "创意分析专家",
+      "conclusion": "把完整库存管理缩小为收货现场三方核验，聚焦分批到货和异常留证，不复制 ERP。"
+    },
+    {
+      "role": "用户需求专家",
+      "conclusion": "收货触发场景清晰；需要观察目标商户的实际收货频率、SKU 数量及纸单/系统切换成本。"
+    },
+    {
+      "role": "竞品分析专家",
+      "conclusion": "Shopify 等库存系统已提供收货能力；独立工具的价值必须来自低部署成本、跨系统 CSV 工作流或更清晰的差异报告。"
+    },
+    {
+      "role": "技术评估专家",
+      "conclusion": "CSV/XLSX 导入、条码扫描、分批收货记录、照片附件和 PDF 导出均可用 .NET 实现；条码匹配和包装单位换算需人工确认。"
+    },
+    {
+      "role": "商业分析专家",
+      "conclusion": "错收、短收可能造成库存和供应商争议成本，但使用频率和付费意愿未知。"
+    },
+    {
+      "role": "合规审核专家",
+      "conclusion": "订单和供应商资料应默认本地处理；照片可能包含人员、地址或商业信息，导出时需可控。"
+    },
+    {
+      "role": "质量审核专家",
+      "conclusion": "候选具备明确用户、触发场景、输入处理输出及 MVP，可按新发现入库；不能将异常自动认定为供应商责任。"
+    }
+  ],
+  "score": {
+    "demand_realism_and_pain": 16,
+    "differentiation_and_competition": 9,
+    "target_user_and_frequency": 7,
+    "commercial_space": 7,
+    "development_feasibility": 14,
+    "maintenance_sustainability": 8,
+    "compliance_and_other_risks": 4,
+    "total": 65,
+    "scale": 100,
+    "notes": "候选阶段结构化估计，非市场测量。用户讨论证明问题形态存在，但尚无独立访谈、频率统计或付费验证。"
+  },
+  "decision": "新发现；待验证，不代表值得推荐或立项。",
+  "risks": [
+    "库存软件和 POS/ERP 通常已包含收货流程，独立工具可能造成重复录入",
+    "供应商货号、SKU、条码和包装单位不一致会降低自动匹配准确率",
+    "分批收货、退货和补货规则可能扩大范围，MVP 必须严格限制",
+    "照片及采购资料可能包含商业敏感信息",
+    "小型商户可能认为 Excel 或现有 POS 已经足够"
+  ],
+  "next_action": "访谈至少5家小型零售/批发商，观察至少10张脱敏采购单及对应送货单，统计分批到货、短收、错货、破损和人工核对耗时；用现有 POS/库存软件对照，验证是否存在不替换系统也值得购买的独立收货核验需求。",
+  "summary": "导入采购单并录入或扫码实际到货数量，对照送货单和实物数量标记短收、多收、错货及破损，保存异常证据并导出收货差异单。"
+}
