@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "last_updated": "2027-01-01",
-  "total": 12,
+  "last_updated": "2027-01-02",
+  "total": 13,
   "records": [
     {
       "id": "RES-20261224-001",
@@ -184,6 +184,19 @@
         "COMP-000019",
         "COMP-000020"
       ]
+    },
+    {
+      "id": "RES-20270102-001",
+      "title": "Windows 供应商到货核验、设计源文件交付与电脑重装准备多方向创意发现",
+      "category": "小型商户运营与专业文件工作流",
+      "status": "已完成",
+      "summary": "扫描采购到货三方核验、设计源文件交付检查和 Windows 电脑重装/迁移准备三个方向，形成三个候选并新增 IDEA-000011 到货核验（新发现）。",
+      "updated_date": "2027-01-02",
+      "file": "research/daily/RES-20270102-001.md",
+      "idea_ids": [
+        "IDEA-000011"
+      ],
+      "competitor_ids": []
     }
   ]
 }
